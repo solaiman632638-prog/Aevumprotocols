@@ -54,7 +54,7 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
         <Section title="Your reported regimen">
           <ul className="grid gap-px overflow-hidden rounded-2xl bg-rule sm:grid-cols-2">
             {answer.regimenSummary.map((item) => (
-              <li key={item.compound} className="bg-sheet p-4">
+              <li key={item.compound} className="bg-sheet p-4 sm:last:odd:col-span-2">
                 <p className="font-medium">{item.compound}</p>
                 <p className="mt-1 text-sm text-mute">
                   {item.reportedAmount} · {item.reportedFrequency}
@@ -81,7 +81,7 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
         <Section title="Side effects">
           <ul className="grid gap-px overflow-hidden rounded-2xl bg-rule sm:grid-cols-2">
             {answer.sideEffects.map((item) => (
-              <li key={item.name} className="bg-sheet p-4">
+              <li key={item.name} className="bg-sheet p-4 sm:last:odd:col-span-2">
                 <p className="font-medium">{item.name}</p>
                 <p className="mt-1 text-xs text-mute">
                   {item.severity} · {item.evidenceQuality}
