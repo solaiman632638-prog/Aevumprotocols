@@ -9,7 +9,7 @@ export function AccountLink({ className }: { className: string }) {
   const signedIn = configured && ready && Boolean(email);
   const label = !configured || !ready ? "Account" : signedIn ? "Dashboard" : "Sign in";
   return (
-    <Link href={signedIn ? "/dashboard" : "/account"} className={className}>
+    <Link href={signedIn ? "/dashboard" : "/account?mode=login"} className={className}>
       {label}
     </Link>
   );

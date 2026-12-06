@@ -228,3 +228,9 @@
     color: inherit;
   }
 }
+
+/* Sign-up page entrance (JoinPage). */
+@keyframes join-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}

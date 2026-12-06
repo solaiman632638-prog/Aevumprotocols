@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { AccountLink } from "@/components/layout/AccountLink";
+import { JoinLink } from "@/components/layout/JoinLink";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { SiteOnly } from "@/components/layout/AppRoute";
 
@@ -7,7 +8,6 @@ import { SiteOnly } from "@/components/layout/AppRoute";
 const links = [
   { href: "/peptides", label: "Peptides" },
   { href: "/labs", label: "Labs" },
-  { href: "/today", label: "Today" },
   { href: "/ai", label: "Aevum AI" },
 ];
 
@@ -73,6 +73,10 @@ export function Header() {
               {link.label}
             </Link>
           ))}
+          <JoinLink
+            className={navLink}
+            accentClassName="text-[0.85rem] font-semibold text-pine no-underline hover:text-pine-deep"
+          />
           <AccountLink className={navLink} />
         </nav>
       </div>
