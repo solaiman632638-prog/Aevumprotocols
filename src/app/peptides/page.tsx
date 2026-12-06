@@ -23,9 +23,14 @@ export default function CompoundsPage() {
         or study gives one. Each page holds the evidence, the risks, and the
         dosing together.
       </p>
-      <Link href="/calculator" className="btn-secondary mt-6">
-        Vial calculator
-      </Link>
+      <div className="mt-6 flex flex-wrap items-center gap-3">
+        <Link href="/calculator" className="btn-secondary">
+          Vial calculator
+        </Link>
+        <Link href="/supplements" className="text-sm font-medium text-pine-deep no-underline hover:underline">
+          Supplements
+        </Link>
+      </div>
       <div className="mt-8">
         <LibraryIndex rows={compoundRows} />
       </div>

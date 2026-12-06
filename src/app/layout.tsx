@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Doto, Space_Grotesk, Space_Mono } from "next/font/google";
+import { Doto, Figtree, Space_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { counts } from "@/lib/data/compounds";
@@ -8,10 +8,10 @@ import { SyncBridge } from "@/components/sync/SyncBridge";
 import { ServiceWorker } from "@/components/layout/ServiceWorker";
 import "./globals.css";
 
-const sans = Space_Grotesk({
+const sans = Figtree({
   subsets: ["latin"],
-  variable: "--font-grotesk",
-  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-figtree",
+  weight: ["400", "500", "600", "700"],
 });
 
 const readout = Doto({
@@ -32,7 +32,6 @@ export const metadata: Metadata = {
     default: "Aevum · Peptide protocols and evidence",
     template: "%s · Aevum",
   },
-  // Kept in step with the register so the count can never go stale.
   description: `Log what you took, see what the human evidence actually says, and track every injection. ${counts.total} peptide compounds with protocols, published dosing, interaction warnings, and vial math.`,
   openGraph: {
     title: "Aevum · Peptide protocols and evidence",
@@ -48,8 +47,9 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
-  // Lets the tab bar sit under the home indicator and pad itself with safe-area insets.
+  themeColor: "#f7f6f2",
+  width: "device-width",
+  initialScale: 1,
   viewportFit: "cover",
 };
 

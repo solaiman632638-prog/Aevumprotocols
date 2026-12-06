@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Aevum",
     short_name: "Aevum",
     id: "/today",
-    description: "Daily check-ins, training, supplements, and peptides in one place.",
+    description: "Daily check-ins, supplements, and peptides in one place.",
     start_url: "/today",
     scope: "/",
     orientation: "portrait",
@@ -15,8 +15,7 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#ffffff",
     shortcuts: [
       { name: "Today's check-in", short_name: "Today", url: "/today" },
-      { name: "Log a workout", short_name: "Training", url: "/train" },
-      { name: "Supplements", url: "/supplements" },
+      { name: "Peptides", url: "/peptides" },
     ],
     icons: [
       { src: "/app-icon/192", sizes: "192x192", type: "image/png" },

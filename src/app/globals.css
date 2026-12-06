@@ -1,45 +1,40 @@
 @import "tailwindcss";
 
 /**
- * Aevum — clean light tokens, used across the whole site and app.
+ * Aevum — clinical wellness tokens (Superpower-adjacent).
  *
- * White paper, soft grey cards, near-black type. Token names predate
- * the palette: "pine" is the primary fill, "pine-deep" the same as text,
- * "brass" a signal colour kept for meaning (evidence tiers, legends), and
- * "glow" the warm highlight behind heroes.
+ * Soft warm paper, quiet sage primary, calm mute text. Dark athletic
+ * stages and orange glow are retired; product truth stays the same.
  */
 @theme {
-  --color-paper: #ffffff;
-  --color-sheet: #f6f6f4;
-  --color-panel: #ebebe8;
-  --color-ink: #111111;
-  --color-mute: #63635e;
-  --color-dim: #95958f;
-  --color-pine: #111111;
-  --color-pine-deep: #111111;
-  --color-pine-hover: #000000;
-  --color-brass: #63635e;
-  --color-rule: #e6e6e2;
-  --color-warn: #c0392b;
-  --color-warn-tint: #fbe9e6;
+  --color-paper: #f7f6f2;
+  --color-sheet: #ffffff;
+  --color-panel: #eef0eb;
+  --color-ink: #14201b;
+  --color-mute: #5c6b63;
+  --color-dim: #8a968e;
+  --color-pine: #1f6b57;
+  --color-pine-deep: #164c3e;
+  --color-pine-hover: #185746;
+  --color-brass: #6b7a70;
+  --color-rule: #e2e6e1;
+  --color-warn: #b54a3a;
+  --color-warn-tint: #f8ebe8;
   --color-on-accent: #ffffff;
-  --color-glow: #ff6a1a;
+  --color-glow: #1f6b57;
 
-  /* Metric identity. Always paired with a text label, never colour alone. */
-  --color-recovery: #0b8f6b;
-  --color-sleep: #5560e8;
-  --color-strain: #c2701a;
+  --color-recovery: #1f6b57;
+  --color-sleep: #4a6fa5;
+  --color-strain: #b0792e;
 
-  --font-display: var(--font-grotesk), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-grotesk), "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-figtree), "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-figtree), "Figtree", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-space-mono), "Space Mono", ui-monospace, SFMono-Regular, monospace;
-  /* Dot-matrix numerals, for figures that should read as an instrument. */
   --font-readout: var(--font-doto), "Doto", var(--font-space-mono), monospace;
 
   --default-transition-duration: 160ms;
 }
 
-/* Uppercase, letter-spaced buttons with soft corners. */
 @utility btn-primary {
   display: inline-flex;
   align-items: center;
@@ -49,13 +44,17 @@
   border-radius: 999px;
   background-color: var(--color-pine);
   color: var(--color-on-accent);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   &:hover {
     background-color: var(--color-pine-hover);
+  }
+  &:active {
+    background-color: var(--color-pine-deep);
   }
 }
 
@@ -69,17 +68,20 @@
   border: 1px solid var(--color-rule);
   background-color: var(--color-sheet);
   color: var(--color-ink);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   &:hover {
     border-color: var(--color-ink);
   }
+  &:active {
+    background-color: var(--color-panel);
+  }
 }
 
-/* White pill button for dark panels. */
 @utility btn-light {
   display: inline-flex;
   align-items: center;
@@ -88,41 +90,44 @@
   padding: 0.85rem 1.75rem;
   border-radius: 999px;
   background-color: #ffffff;
-  color: #111111;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  color: #14201b;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   &:hover {
-    background-color: #ececec;
+    background-color: #eef0eb;
   }
 }
 
-/* Dark rounded stage behind hero sections. */
+/* Soft clinical band behind marketing panels (replaces the old dark stage). */
 @utility stage {
-  background-color: #0b0c0f;
+  background-color: #e8efe9;
   background-image:
-    radial-gradient(ellipse 70% 60% at 75% 45%, rgb(70 82 110 / 0.55), transparent 70%),
-    radial-gradient(ellipse 60% 50% at 10% 100%, rgb(40 44 56 / 0.6), transparent 70%);
-  color: #ffffff;
+    radial-gradient(ellipse 80% 70% at 85% 20%, rgb(31 107 87 / 0.12), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 5% 90%, rgb(74 111 165 / 0.08), transparent 55%);
+  color: var(--color-ink);
 }
 
-/* Small uppercase label above headings and in table groups. */
 @utility eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 400;
-  letter-spacing: 0.16em;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-mute);
+  color: var(--color-pine);
 }
 
 @layer base {
   html {
     background-color: var(--color-paper);
     color: var(--color-ink);
-    scroll-padding-top: 5.5rem;
+    /* Header clearance + phone tab bar when present. */
+    scroll-padding-top: calc(4.5rem + env(safe-area-inset-top));
+    scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom));
+    overflow-x: clip;
   }
 
   body {
@@ -132,11 +137,13 @@
     font-size: 1.0625rem;
     line-height: 1.55;
     color-scheme: light;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   ::selection {
-    background: var(--color-ink);
-    color: var(--color-paper);
+    background: color-mix(in srgb, var(--color-pine) 22%, var(--color-paper));
   }
 
   h1,
@@ -147,12 +154,21 @@
 
   a {
     cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
   }
 
   button,
   [type="button"],
   [type="submit"] {
     cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 1rem; /* stops iOS zooming inputs under 16px */
   }
 
   :focus-visible {
@@ -166,7 +182,6 @@
   }
 }
 
-/* Endless logo slide: the track holds two copies, so moving it half its width loops seamlessly. */
 .marquee {
   mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
 }

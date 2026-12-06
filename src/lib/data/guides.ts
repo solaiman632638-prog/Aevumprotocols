@@ -2,8 +2,8 @@ import entries from "@/lib/data/guides.json";
 import type { CategorySlug } from "@/lib/types";
 
 /**
- * Full dosing protocols: titration, schedule, duration, and handling for 43
- * compounds. Compounds the NovaEvum catalog stocks also have a worksheet in
+ * Full dosing protocols: titration, schedule, duration, and handling.
+ * Compounds the NovaEvum catalog stocks also have a worksheet in
  * protocols.ts; the guide renders as an extra section on that page.
  */
 export type GuideSection = { title: string; items: string[] };

@@ -10,22 +10,21 @@ import { AccountLink } from "@/components/layout/AccountLink";
 const icons = {
   today: "M4 13h4l2-5 4 10 2-5h4",
   compounds: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3M7.5 15h9",
-  ai: "M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM18 16l.8 2.2L21 19l-2.2.8L18 22l-.8-2.2L15 19l2.2-.8z",
-  train: "M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12",
+  labs: "M8 2h8M10 2v4l-5 14h14L14 6V2M9 14h6",
   more: "M4 7h16M4 12h16M4 17h16",
 };
 
 const tabs = [
-  { href: "/today", label: "Today", icon: icons.today },
   { href: "/peptides", label: "Peptides", icon: icons.compounds },
-  { href: "/ai", label: "AI", icon: icons.ai },
-  { href: "/train", label: "Training", icon: icons.train },
+  { href: "/labs", label: "Labs", icon: icons.labs },
+  { href: "/today", label: "Today", icon: icons.today },
 ];
 
 const moreLinks = [
-  { href: "/labs", label: "Labs" },
+  { href: "/ai", label: "Aevum AI" },
+  { href: "/calculator", label: "Vial calculator" },
   { href: "/supplements", label: "Supplements" },
-  { href: "/app", label: "Get the app" },
+  { href: "/stacks", label: "Stacks" },
 ];
 
 function Icon({ d }: { d: string }) {
@@ -107,15 +106,15 @@ export function TabBar() {
                 <Link
                   href={tab.href}
                   aria-current={on ? "page" : undefined}
-                  className={`relative flex h-16 flex-col items-center justify-center gap-1 text-[0.65rem] font-semibold uppercase tracking-[0.06em] no-underline transition-colors ${
-                    on ? "text-ink" : "text-mute active:text-ink"
+                  className={`relative flex h-14 flex-col items-center justify-center gap-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.04em] no-underline transition-colors touch-manipulation ${
+                    on ? "text-pine" : "text-mute active:text-ink"
                   }`}
                 >
                   {on ? (
                     <motion.span
                       layoutId="tab-active"
                       aria-hidden
-                      className="absolute top-0 h-0.5 w-8 rounded-full bg-ink"
+                      className="absolute top-0 h-0.5 w-8 rounded-full bg-pine"
                       transition={{ type: "spring", stiffness: 500, damping: 40 }}
                     />
                   ) : null}
@@ -131,8 +130,8 @@ export function TabBar() {
               aria-expanded={open}
               aria-controls="more-menu"
               onClick={() => setOpen((value) => !value)}
-              className={`flex h-16 w-full flex-col items-center justify-center gap-1 text-[0.65rem] font-semibold uppercase tracking-[0.06em] ${
-                open || moreActive ? "text-ink" : "text-mute active:text-ink"
+              className={`flex h-14 w-full flex-col items-center justify-center gap-0.5 text-[0.62rem] font-semibold uppercase tracking-[0.04em] touch-manipulation ${
+                open || moreActive ? "text-pine" : "text-mute active:text-ink"
               }`}
             >
               <Icon d={icons.more} />

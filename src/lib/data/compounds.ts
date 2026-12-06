@@ -55,6 +55,14 @@ const extraGuides = guides.filter((guide) => {
   return claimed?.slug !== guide.slug;
 });
 
+const coveredSlugs = new Set([
+  ...library.map((entry) => entry.slug),
+  ...extraGuides.map((guide) => guide.slug),
+]);
+
+/** NovaEvum worksheets with no monograph and no dosing guide yet. */
+const orphanWorksheets = protocols.filter((protocol) => !coveredSlugs.has(protocol.slug));
+
 /** Every monograph and every protocol, one row per compound. */
 export const compoundRows: CompoundRow[] = [
   ...library.map((entry) => {
@@ -89,11 +97,28 @@ export const compoundRows: CompoundRow[] = [
       keywords: [...(entry?.synonyms ?? []), guide.typical, ...(entry?.effects ?? [])].join(" "),
     };
   }),
+  ...orphanWorksheets.map((protocol) => ({
+    slug: protocol.slug,
+    name: protocol.name,
+    system: categorySystem[protocol.category],
+    systemLabel: systemName(categorySystem[protocol.category]),
+    status: "research" as StatusSlug,
+    statusLabel: statusName("research"),
+    primaryUse: protocol.summary,
+    score: protocol.researchScore,
+    hasProtocol: false,
+    stocked: true,
+    keywords: [...protocol.synonyms, protocol.summary].join(" "),
+  })),
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 /** Every URL the section answers on, including protocol-slug aliases. */
 export const compoundSlugs: string[] = [
-  ...new Set([...compoundRows.map((row) => row.slug), ...guides.map((guide) => guide.slug)]),
+  ...new Set([
+    ...compoundRows.map((row) => row.slug),
+    ...guides.map((guide) => guide.slug),
+    ...protocols.map((protocol) => protocol.slug),
+  ]),
 ];
 
 export function compoundPage(slug: string): CompoundPage | null {
@@ -102,15 +127,19 @@ export function compoundPage(slug: string): CompoundPage | null {
     return { canonical: entry.slug, entry, guide: primaryGuide(entry.slug), worksheet: worksheetFor(entry.slug) };
   }
   const guide = getGuide(slug);
-  if (!guide) return null;
-  const linked = guide.librarySlug ? getEntry(guide.librarySlug) : undefined;
-  const claimed = guide.librarySlug ? primaryGuide(guide.librarySlug) : undefined;
-  return {
-    canonical: claimed?.slug === guide.slug && linked ? linked.slug : guide.slug,
-    entry: linked,
-    guide,
-    worksheet: worksheetFor(guide.slug),
-  };
+  if (guide) {
+    const linked = guide.librarySlug ? getEntry(guide.librarySlug) : undefined;
+    const claimed = guide.librarySlug ? primaryGuide(guide.librarySlug) : undefined;
+    return {
+      canonical: claimed?.slug === guide.slug && linked ? linked.slug : guide.slug,
+      entry: linked,
+      guide,
+      worksheet: worksheetFor(guide.slug),
+    };
+  }
+  const worksheet = getProtocol(slug);
+  if (!worksheet) return null;
+  return { canonical: worksheet.slug, worksheet };
 }
 
 export const counts = {

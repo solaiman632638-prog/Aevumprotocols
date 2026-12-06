@@ -27,11 +27,11 @@ export function Figure({ value, label }: { value: string; label: string }) {
   const suffix = value.replace(/[0-9.]/g, "");
 
   return (
-    <div className="border-t border-rule py-10 pr-4">
-      <dt className="eyebrow">{label}</dt>
+    <div className="border-t border-rule px-1 py-6 sm:py-10 sm:pr-4">
+      <dt className="eyebrow text-[0.65rem] sm:text-xs">{label}</dt>
       <dd
         ref={ref as React.Ref<HTMLElement>}
-        className="mt-3 text-6xl font-light tracking-[-0.02em] tabular-nums sm:text-7xl"
+        className="mt-2 text-4xl font-light tracking-[-0.02em] tabular-nums sm:mt-3 sm:text-7xl"
         style={{ fontFamily: "var(--font-readout)" }}
       >
         {countable ? shown : ""}

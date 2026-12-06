@@ -41,7 +41,7 @@ export function GoalExplorer({ goals }: { goals: Goal[] }) {
               aria-selected={selected}
               aria-controls="goal-panel"
               onClick={() => setActive(item.key)}
-              className={`relative min-h-11 shrink-0 rounded-2xl border px-4 text-sm transition-colors sm:px-5 ${
+              className={`relative min-h-11 shrink-0 touch-manipulation rounded-2xl border px-3.5 text-sm transition-colors sm:px-5 ${
                 selected ? "border-ink text-on-accent" : "border-rule text-mute hover:border-mute hover:text-ink"
               }`}
             >

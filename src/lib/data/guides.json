@@ -12,7 +12,7 @@
   "vials": [
    10,
    30,
-   60
+   50
   ],
   "bac": [
    1,
@@ -20,7 +20,7 @@
    3
   ],
   "important": "Reconstitute with bacteriostatic water only. Do not use sodium chloride (saline) bacteriostatic water. The wrong diluent can ruin the entire vial.",
-  "bacNote": "Works with anywhere from 1 mL to 3 mL of bacteriostatic water. Less water makes a stronger solution with smaller draws; more water dilutes it for larger, easier-to-measure draws. Always bacteriostatic water, never saline.",
+  "bacNote": "Works with anywhere from 1 mL to 3 mL of bacteriostatic water. Less water makes a stronger solution with smaller draws; more water dilutes it for larger, easier-to-measure draws. Always bacteriostatic water, never saline. NovaEvum stocks 10, 30, and 50 mg vials.",
   "recon": [],
   "sections": [
    {
@@ -2079,17 +2079,17 @@
   "route": "Subcutaneous",
   "typical": "20 → 100 mg, 3× weekly",
   "librarySlug": "nad-nmn-nr-complex",
-  "defaultVialMg": 500,
-  "defaultWaterMl": 10,
+  "defaultVialMg": 1000,
+  "defaultWaterMl": 5,
   "startDoseMcg": 20000,
   "vials": [
-   500
+   1000
   ],
   "bac": [
    5,
    10
   ],
-  "bacNote": "NAD+ is quite acidic and can sting or burn going in. A larger fill (10 mL) and a slow push both reduce that. Subcutaneous doses are usually small and ramped up gradually.",
+  "bacNote": "NovaEvum stocks a 1000 mg vial. NAD+ is quite acidic and can sting or burn going in. A larger fill (10 mL → 100 mg/mL) and a slow push both reduce that. At 5 mL the concentration is 200 mg/mL.",
   "recon": [
    "Because it is acidic, plan to inject slowly to limit the sting."
   ],
@@ -2101,7 +2101,7 @@
      "Week 2: 50 mg",
      "Week 3 onward: 100 mg per dose if well tolerated",
      "Dose 3 times per week (for example Monday, Wednesday, Friday), not daily",
-     "At a 10 mL fill (50 mg/mL), 50 mg is a 1 mL draw (100 units) and 100 mg is 2 mL, two full 1 mL syringes. At a 5 mL fill (100 mg/mL), 100 mg fits one syringe (100 units)"
+     "At a 5 mL fill on the 1000 mg vial (200 mg/mL), 20 mg is 10 units, 50 mg is 25 units, and 100 mg is 50 units. A 10 mL fill (100 mg/mL) doubles those draws and usually stings less"
     ]
    },
    {
@@ -2136,17 +2136,17 @@
   "route": "Subcutaneous or intramuscular",
   "typical": "200–600 mg, 2–3× weekly",
   "librarySlug": "glutathione",
-  "defaultVialMg": 1500,
+  "defaultVialMg": 1200,
   "defaultWaterMl": 5,
   "startDoseMcg": 200000,
   "vials": [
-   1500
+   1200
   ],
   "bac": [
    3,
    5
   ],
-  "bacNote": "A large 1500 mg vial. Filling to 5 mL gives 300 mg/mL, which keeps common doses on a standard 1 mL insulin syringe: 200 mg is 67 units, 300 mg a full 100 units. A 3 mL fill (500 mg/mL) makes draws smaller still (200 mg is 40 units). A 600 mg dose is 2 mL at the 5 mL fill, so split it into two injections at different sites.",
+  "bacNote": "NovaEvum stocks a 1200 mg vial. Filling to 5 mL gives 240 mg/mL: 200 mg is 83 units, 240 mg a full 100 units. A 3 mL fill (400 mg/mL) makes draws smaller (200 mg is 50 units). A 600 mg dose is 2.5 mL at the 5 mL fill, so split it across sites.",
   "recon": [],
   "sections": [
    {
@@ -2154,8 +2154,8 @@
     "items": [
      "200 mg to 600 mg per injection, 2 to 3 times weekly is the common range for antioxidant and detox support",
      "Skin-brightening protocols run at the higher end",
-     "At a 5 mL fill on the 1500 mg vial (300 mg/mL), 200 mg is a 0.67 mL draw (67 units) and 300 mg is a full 1 mL (100 units) on an insulin syringe",
-     "A 600 mg dose is 2 mL, more than one insulin syringe holds, so split it into two injections at different sites",
+     "At a 5 mL fill on the 1200 mg vial (240 mg/mL), 200 mg is a 0.83 mL draw (83 units) and 240 mg is a full 1 mL (100 units) on an insulin syringe",
+     "A 600 mg dose is 2.5 mL, more than one insulin syringe holds, so split it into two injections at different sites",
      "Injecting more than about 1.5 mL into a single subcutaneous site tends to leak, so splitting a large dose across two sites is good practice anyway"
     ]
    },

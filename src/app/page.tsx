@@ -1,82 +1,56 @@
 import Link from "next/link";
 import { Faq } from "@/components/home/Faq";
-import { Figure } from "@/components/home/Figure";
 import { GoalExplorer, type Goal } from "@/components/home/GoalExplorer";
 import { Hero } from "@/components/home/Hero";
+import { PhoneFrame } from "@/components/home/PhoneFrame";
 import { Reveal } from "@/components/home/Reveal";
 import { Ticker } from "@/components/home/Ticker";
 import { Wearables } from "@/components/home/Wearables";
 import { compoundRows, counts } from "@/lib/data/compounds";
-import { sites } from "@/lib/peptides/catalog";
+import { prescribeFromLabs, sampleLabFlags } from "@/lib/labs/prescriptions";
 
 const wrap = "mx-auto max-w-7xl px-4 sm:px-6";
-const display = "font-display font-normal tracking-[-0.04em]";
-const sectionHeading = `${display} text-[2.6rem] leading-[0.98] sm:text-6xl lg:text-7xl`;
-/** Section rhythm: tighter on phones, where every screen of scroll counts. */
-const band = "py-16 sm:py-24 lg:py-32";
-const card = "rounded-3xl border border-rule bg-sheet";
+const display = "font-display font-medium tracking-[-0.035em]";
+const sectionHeading = `${display} text-[1.85rem] leading-[1.08] sm:text-5xl lg:text-6xl`;
+const band = "py-12 sm:py-24 lg:py-28";
 
-/** Small line icons, drawn in the current text colour. */
-const icons: Record<string, React.ReactNode> = {
-  register: <path d="M5 4h10a2 2 0 0 1 2 2v14l-7-3-7 3V6a2 2 0 0 1 2-2Z" />,
-  warn: <path d="M12 3 2.5 20h19L12 3Zm0 6v5m0 3v.5" />,
-  sites: <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />,
-  train: <path d="M3 12h3m12 0h3M6 8v8m12-8v8M9 6v12m6-12v12M9 12h6" />,
-  ai: <path d="M12 3v3m0 12v3M3 12h3m12 0h3M6 6l2 2m8 8 2 2m0-12-2 2m-8 8-2 2M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />,
-  calc: <path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2 3h8v3H8V6Zm0 6h2m3 0h3m-8 3h2m3 0h3m-8 3h2m3 0h3" />,
-};
+const sampleRx = prescribeFromLabs(sampleLabFlags).slice(0, 4);
 
-const features = [
+const pillars = [
   {
-    icon: "register",
-    title: "The evidence register",
-    body: `${counts.total} compounds, each ranked on how much human evidence stands behind it and what hazards are known.`,
     href: "/peptides",
+    eyebrow: "Available now",
+    title: "Peptide register",
+    body: `${counts.total} compounds with protocols, published dosing where it exists, and plain evidence tiers.`,
+    cta: "Browse peptides",
+    points: ["Evidence-ranked", "Worksheet amounts", "Interaction flags"],
   },
   {
-    icon: "warn",
-    title: "Interaction warnings",
-    body: "Flags when what you run works against itself, shares a mechanism, or collides with your medication.",
-    href: "/peptides",
-  },
-  {
-    icon: "sites",
-    title: "Injection site rotation",
-    body: `${sites.length} sites across the front and back of the body, rotated so the same spot is never hit twice running.`,
-    href: "/today",
-  },
-  {
-    icon: "train",
-    title: "Training and recovery",
-    body: "Sessions, sleep, soreness and side effects side by side, so overreaching shows up before it becomes an injury.",
-    href: "/train",
-  },
-  {
-    icon: "ai",
-    title: "Aevum AI",
-    body: "Ask in plain words. Answers come straight from the register, with the evidence behind them.",
-    href: "/ai",
-  },
-  {
-    icon: "calc",
-    title: "Vial calculator",
-    body: "Reconstitution math and same-syringe checks, worked out for you instead of on the back of a box.",
-    href: "/calculator",
+    href: "/labs",
+    eyebrow: "Coming soon",
+    title: "Aevum Biolabs",
+    body: "One performance blood panel. Flags become educational peptide worksheets — reviewed by a licensed practitioner.",
+    cta: "Join the waitlist",
+    points: ["100+ markers planned", "Peptides from your results", "Retest every 3–6 months"],
   },
 ];
 
 const steps = [
   {
-    title: "Tell Aevum your goal",
-    body: "Recovery, strength, endurance, sleep or making weight. Aevum shows what the research covers for it.",
+    title: "Browse the register",
+    body: "Every peptide ranked by human evidence — not by popularity.",
   },
   {
-    title: "Log in thirty seconds",
-    body: "What you took, where you pinned it, and how training went. Tomorrow it is already filled in.",
+    title: "Run a protocol",
+    body: "Goals and risk shape an educational worksheet from the catalog.",
   },
   {
-    title: "Watch the block",
-    body: "Sites, side effects and recovery over weeks, so you see what a training block is really doing to you.",
+    title: "Log every pin",
+    body: "Sites, side effects, and training in thirty seconds.",
+  },
+  {
+    title: "Add Labs when it opens",
+    body: "Bloodwork maps to peptide worksheets. Practitioner review first.",
   },
 ];
 
@@ -89,28 +63,20 @@ const tiers = [
 
 const faqs = [
   {
-    q: "Is Aevum really free?",
-    a: "Yes. Every feature is free and there is no card to enter. Your log works straight away in your browser, and a free account saves your history so you can see it on any device.",
+    q: "What can I use today vs what’s coming?",
+    a: "The peptide register, protocols, calculator, Today log, training, and Aevum AI are live. Aevum Biolabs — blood testing that maps to peptide worksheets — is on the waitlist.",
   },
   {
     q: "Does Aevum tell me how much to take?",
-    a: "Aevum shows what is published in the research for each compound, and says plainly when no established human dosing exists. It never works out an amount from your own daily numbers. It is educational, not medical advice.",
+    a: "Aevum shows what is published in the research for each compound, and says plainly when no established human dosing exists. Recommendations are educational worksheets — not medical prescriptions.",
+  },
+  {
+    q: "How will Labs prescribe peptides?",
+    a: "Out-of-range markers map to educational worksheets in the register. A licensed practitioner reviews before anything is run. It is not an automatic clinic order.",
   },
   {
     q: "How is the evidence ranked?",
-    a: "Every compound sits in one of four tiers, from best evidenced to most uncertain, based on how much human evidence stands behind it and what hazards are known. Popular does not mean safe, and the register says so.",
-  },
-  {
-    q: "Can I use it on my phone?",
-    a: (
-      <>
-        Yes. Aevum installs from the website onto your home screen and opens full-screen like any other app.{" "}
-        <Link href="/app" className="text-ink underline decoration-rule underline-offset-4">
-          See how to install it
-        </Link>
-        .
-      </>
-    ),
+    a: "Every compound sits in one of four tiers, from best evidenced to most uncertain, based on how much human evidence stands behind it and what hazards are known.",
   },
   {
     q: "I compete in tested sport. Is that a problem?",
@@ -118,7 +84,6 @@ const faqs = [
   },
 ];
 
-/** Training goals and the register entries researched for each. No amounts. */
 const goalPicks: { key: string; label: string; blurb: string; slugs: string[] }[] = [
   {
     key: "recovery",
@@ -179,39 +144,40 @@ export default function HomePage() {
 
       <Ticker names={names} />
 
-      <section className={wrap} aria-label="Aevum in numbers">
-        <dl className="grid grid-cols-2 lg:grid-cols-4">
-          <Figure value={String(counts.total)} label="Compounds" />
-          <Figure value={String(counts.stocked)} label="On NovaEvum" />
-          <Figure value={String(sites.length)} label="Injection sites mapped" />
-          <Figure value="30s" label="Daily check-in" />
-        </dl>
-      </section>
-
-      <section className={`${wrap} ${band}`} aria-labelledby="features-heading">
+      {/* Two lead products */}
+      <section className={`${wrap} ${band}`} aria-labelledby="pillars-heading">
         <Reveal>
-          <p className="eyebrow">What you get</p>
-          <h2 id="features-heading" className={`mt-5 max-w-3xl ${sectionHeading}`}>
-            Everything you run, in one place.
+          <p className="eyebrow">What Aevum is for</p>
+          <h2 id="pillars-heading" className={`mt-3 max-w-2xl ${sectionHeading}`}>
+            Peptides today. Labs when you need the bloodwork.
           </h2>
         </Reveal>
-        <ul className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((item, index) => (
-            <li key={item.title}>
-              <Reveal delay={index * 70} className="h-full">
+        <ul className="mt-10 grid gap-4 sm:mt-14 lg:grid-cols-2">
+          {pillars.map((pillar, index) => (
+            <li key={pillar.href}>
+              <Reveal delay={index * 80} className="h-full">
                 <Link
-                  href={item.href}
-                  className={`group flex h-full flex-col ${card} p-6 no-underline transition-shadow hover:shadow-[0_20px_50px_-25px_rgba(0,0,0,0.3)] sm:p-8`}
+                  href={pillar.href}
+                  className="group flex h-full flex-col rounded-3xl border border-rule bg-sheet p-6 no-underline transition-shadow hover:shadow-[0_24px_50px_-28px_rgba(20,32,27,0.35)] sm:p-8"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-panel text-ink">
-                    <svg aria-hidden viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                      {icons[item.icon]}
-                    </svg>
-                  </span>
-                  <h3 className="mt-8 text-2xl tracking-[-0.02em]">{item.title}</h3>
-                  <p className="mt-3 text-mute">{item.body}</p>
-                  <span aria-hidden className="mt-auto pt-6 text-dim transition-transform group-hover:translate-x-1 group-hover:text-ink">
-                    →
+                  <p className="eyebrow">{pillar.eyebrow}</p>
+                  <h3 className="mt-4 text-2xl font-medium tracking-tight text-ink sm:text-3xl">
+                    {pillar.title}
+                  </h3>
+                  <p className="mt-3 flex-1 text-mute">{pillar.body}</p>
+                  <ul className="mt-6 flex flex-wrap gap-2">
+                    {pillar.points.map((point) => (
+                      <li
+                        key={point}
+                        className="rounded-full border border-rule bg-paper px-3 py-1 text-xs text-mute"
+                      >
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                  <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-pine group-hover:gap-3">
+                    {pillar.cta}
+                    <span aria-hidden>→</span>
                   </span>
                 </Link>
               </Reveal>
@@ -220,34 +186,63 @@ export default function HomePage() {
         </ul>
       </section>
 
-      <section id="how" className="scroll-mt-28 bg-sheet">
-        <div className={`${wrap} ${band}`}>
-          <Reveal>
-            <p className="eyebrow">How it works</p>
-            <h2 className={`mt-5 ${sectionHeading}`}>Three steps. Thirty seconds a day.</h2>
-          </Reveal>
-          <ol className="mt-10 grid gap-4 sm:mt-14 lg:grid-cols-3">
-            {steps.map((step, index) => (
-              <li key={step.title}>
-                <Reveal delay={index * 100} className="h-full">
-                  <div className="h-full rounded-3xl bg-paper p-6 sm:p-8">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-ink text-sm font-semibold text-on-accent">
-                      {index + 1}
-                    </span>
-                    <h3 className="mt-8 text-2xl tracking-[-0.02em]">{step.title}</h3>
-                    <p className="mt-3 text-mute">{step.body}</p>
-                  </div>
-                </Reveal>
-              </li>
-            ))}
-          </ol>
+      {/* Peptides deep dive */}
+      <section id="peptides" className={`scroll-mt-28 bg-sheet ${band}`} aria-labelledby="peptides-heading">
+        <div className={wrap}>
+          <div className="grid items-center gap-10 lg:grid-cols-2">
+            <Reveal>
+              <p className="eyebrow">Peptides</p>
+              <h2 id="peptides-heading" className={`mt-3 ${sectionHeading}`}>
+                Every claim, sourced.
+              </h2>
+              <p className="mt-4 max-w-md text-base text-mute sm:text-lg">
+                {counts.total} compounds with protocols and published dosing where
+                it exists. Four plain tiers — popular does not mean safe.
+              </p>
+              <ul className="mt-8 space-y-4">
+                {tiers.map((tier) => (
+                  <li key={tier.name} className="flex items-start gap-4">
+                    <span className={`mt-2 h-2.5 w-2.5 shrink-0 rounded-full ${tier.colour}`} />
+                    <p>
+                      {tier.name}
+                      <span className="text-mute"> · {tier.body}</span>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/peptides" className="btn-primary mt-8 w-full sm:w-auto">
+                Open the register
+              </Link>
+            </Reveal>
+            <Reveal delay={120}>
+              <PhoneFrame label="Sample register entry">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-pine">Register</p>
+                <p className="mt-3 text-2xl font-medium tracking-tight">BPC-157</p>
+                <span className="mt-3 inline-flex rounded-full bg-strain/15 px-3 py-1 text-xs text-strain">
+                  Limited evidence
+                </span>
+                <dl className="mt-6 divide-y divide-rule text-sm">
+                  {[
+                    ["Evidence", "Preclinical-heavy"],
+                    ["Worksheet", "250–500 mcg"],
+                    ["Route", "Subcutaneous"],
+                  ].map(([k, v]) => (
+                    <div key={k} className="flex justify-between gap-3 py-2.5">
+                      <dt className="text-mute">{k}</dt>
+                      <dd className="text-right font-medium">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </PhoneFrame>
+            </Reveal>
+          </div>
         </div>
       </section>
 
       <section id="goals" className={`${wrap} scroll-mt-28 ${band}`} aria-labelledby="goals-heading">
         <Reveal>
           <p className="eyebrow">Peptides by goal</p>
-          <h2 id="goals-heading" className={`mt-5 ${sectionHeading}`}>
+          <h2 id="goals-heading" className={`mt-4 ${sectionHeading}`}>
             Start with your goal.
           </h2>
         </Reveal>
@@ -258,58 +253,90 @@ export default function HomePage() {
         </p>
       </section>
 
-      <section className="border-t border-rule">
-        <div className={`${wrap} grid gap-10 sm:gap-12 lg:grid-cols-2 lg:items-center ${band}`}>
+      {/* Labs coming soon — second main focus */}
+      <section id="labs" className="scroll-mt-28 border-t border-rule bg-sheet" aria-labelledby="labs-heading">
+        <div className={`${wrap} grid items-center gap-10 ${band} lg:grid-cols-2`}>
           <Reveal>
-            <p className="eyebrow">Your results, explained</p>
-            <h2 className={`mt-5 ${sectionHeading}`}>Every claim, sourced.</h2>
-            <p className="mt-6 max-w-md text-lg text-mute">
-              No compound is called safe because it is popular. Each one is
-              ranked in four plain tiers, and where human dosing does not exist,
-              Aevum says so instead of inventing a number.
+            <p className="eyebrow">Aevum Biolabs · Coming soon</p>
+            <h2 id="labs-heading" className={`mt-3 ${sectionHeading}`}>
+              Peptides prescribed from your bloodwork.
+            </h2>
+            <p className="mt-4 max-w-md text-base text-mute sm:text-lg">
+              One performance panel. Out-of-range markers map to educational
+              worksheets in the register. A licensed practitioner reviews before
+              anything is run.
             </p>
-            <ul className="mt-8 space-y-4">
-              {tiers.map((tier) => (
-                <li key={tier.name} className="flex items-start gap-4">
-                  <span className={`mt-2 h-2.5 w-2.5 shrink-0 rounded-full ${tier.colour}`} />
-                  <p>
-                    {tier.name}
-                    <span className="text-mute"> · {tier.body}</span>
-                  </p>
+            <ul className="mt-6 space-y-3 text-sm text-mute">
+              {[
+                "Hormones, recovery, metabolic, heart, thyroid, nutrients",
+                "Demo matching already live on the Labs page",
+                "Heart-rate and training sit beside your results",
+              ].map((line) => (
+                <li key={line} className="flex gap-2">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pine" />
+                  {line}
                 </li>
               ))}
             </ul>
-            <Link href="/peptides" className="btn-secondary mt-10">
-              Read the register
+            <Link href="/labs" className="btn-primary mt-8 w-full sm:w-auto">
+              Join the Labs waitlist
             </Link>
           </Reveal>
-          <Reveal delay={150}>
-            <figure className={`${card} p-6 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.3)] sm:p-10`}>
-              <div className="flex items-center justify-between gap-4">
-                <figcaption className="eyebrow">Sample entry</figcaption>
-                <span className="rounded-full bg-strain/15 px-3 py-1 text-xs text-strain">Limited evidence</span>
-              </div>
-              <p className={`mt-4 ${display} text-5xl`}>BPC-157</p>
-              <div className="mt-6 grid grid-cols-4 gap-1.5" aria-hidden>
-                {tiers.map((tier, index) => (
-                  <span key={tier.name} className={`h-2 rounded-full ${index === 2 ? tier.colour : "bg-rule"}`} />
+          <Reveal delay={120}>
+            <div className="rounded-3xl border border-rule bg-paper p-5 sm:p-8">
+              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-pine">
+                Sample flags → worksheets
+              </p>
+              <ul className="mt-5 space-y-3">
+                {sampleRx.map((rx) => (
+                  <li key={rx.slug}>
+                    <Link
+                      href={`/peptides/${rx.slug}`}
+                      className="block rounded-2xl border border-rule bg-sheet px-4 py-3 no-underline hover:border-pine/40"
+                    >
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <span className="font-medium text-ink">{rx.name}</span>
+                        <span className="font-mono text-[0.65rem] text-mute">
+                          via {rx.fromMarkers.join(", ")}
+                        </span>
+                      </div>
+                      <p className="mt-1 text-sm text-mute">{rx.worksheet}</p>
+                    </Link>
+                  </li>
                 ))}
-              </div>
-              <dl className="mt-8 divide-y divide-rule text-sm">
-                {[
-                  ["Evidence", "No established dosing"],
-                  ["Reported exposure", "250–500 mcg"],
-                  ["How often", "Every day"],
-                  ["Cycle", "8 weeks, then a break"],
-                ].map(([key, value]) => (
-                  <div key={key} className="flex items-baseline justify-between gap-4 py-3">
-                    <dt className="text-mute">{key}</dt>
-                    <dd className="text-right">{value}</dd>
-                  </div>
-                ))}
-              </dl>
-            </figure>
+              </ul>
+              <p className="mt-4 text-xs text-dim">
+                Demo athlete flags from {sampleLabFlags.filter((f) => f.status !== "in-range").length}{" "}
+                markers. Educational only — not a prescription.
+              </p>
+            </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section id="how" className={`scroll-mt-28 ${band}`}>
+        <div className={wrap}>
+          <Reveal>
+            <p className="eyebrow">How it works</p>
+            <h2 className={`mt-4 max-w-2xl ${sectionHeading}`}>
+              Register first. Labs when you&apos;re ready.
+            </h2>
+          </Reveal>
+          <ol className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map((step, index) => (
+              <li key={step.title}>
+                <Reveal delay={index * 80} className="h-full">
+                  <div className="h-full rounded-3xl border border-rule bg-sheet p-6">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-pine text-sm font-semibold text-on-accent">
+                      {index + 1}
+                    </span>
+                    <h3 className="mt-6 text-xl font-medium tracking-tight">{step.title}</h3>
+                    <p className="mt-3 text-sm text-mute">{step.body}</p>
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -319,7 +346,7 @@ export default function HomePage() {
         <div className="grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-4">
             <p className="eyebrow">Questions</p>
-            <h2 id="faq-heading" className={`mt-5 ${sectionHeading}`}>
+            <h2 id="faq-heading" className={`mt-4 ${sectionHeading}`}>
               Good to know.
             </h2>
           </Reveal>
@@ -331,25 +358,19 @@ export default function HomePage() {
 
       <section className={`${wrap} pb-16 sm:pb-24`}>
         <Reveal>
-          <div className="stage overflow-hidden rounded-[2.5rem] px-6 py-16 text-center sm:px-12 sm:py-24">
-            <h2 className={`${display} text-5xl leading-[0.98] sm:text-7xl`}>
-              Peptides, built for performance.
+          <div className="stage overflow-hidden rounded-[2rem] px-6 py-16 text-center sm:rounded-[2.5rem] sm:px-12 sm:py-20">
+            <h2 className={`${display} text-4xl leading-[1.05] sm:text-6xl`}>
+              Peptides. Labs. Evidence.
             </h2>
-            <p className="mx-auto mt-6 max-w-md text-lg text-white/70">
-              Free to start, every feature included. Your first log takes thirty seconds.
+            <p className="mx-auto mt-5 max-w-md text-lg text-mute">
+              Start with the register today. Be first in line when Biolabs opens.
             </p>
-            <div className="mt-10 flex flex-wrap justify-center gap-3">
-              <Link
-                href="/today"
-                className="inline-flex min-h-11 items-center rounded-full bg-on-accent px-7 py-3.5 text-[0.8rem] font-bold uppercase tracking-[0.1em] text-ink no-underline hover:bg-paper"
-              >
-                Start free
-              </Link>
-              <Link
-                href="/peptides"
-                className="inline-flex min-h-11 items-center rounded-full border border-on-accent/30 px-7 py-3.5 text-[0.8rem] font-bold uppercase tracking-[0.1em] text-on-accent no-underline hover:border-on-accent"
-              >
+            <div className="mt-8 grid w-full max-w-sm gap-3 sm:mx-auto sm:mt-10 sm:flex sm:max-w-none sm:flex-wrap sm:justify-center">
+              <Link href="/peptides" className="btn-primary w-full sm:w-auto">
                 Browse peptides
+              </Link>
+              <Link href="/labs" className="btn-secondary w-full sm:w-auto">
+                Labs waitlist
               </Link>
             </div>
           </div>

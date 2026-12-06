@@ -18,8 +18,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const page = compoundPage(slug);
   if (!page) return { title: "Compound" };
-  const name = page.entry?.name ?? page.guide?.name ?? "Compound";
-  const description = page.entry?.summary ?? `${name}: ${page.guide?.typical}. Protocol, reconstitution, and storage.`;
+  const name = page.entry?.name ?? page.guide?.name ?? page.worksheet?.name ?? "Compound";
+  const description =
+    page.entry?.summary ??
+    (page.guide
+      ? `${name}: ${page.guide.typical}. Protocol, reconstitution, and storage.`
+      : page.worksheet?.summary ?? `${name}: reconstitution worksheet and storage.`);
   return { title: name, description, alternates: { canonical: `/peptides/${page.canonical}` } };
 }
 
@@ -31,7 +35,7 @@ export default async function CompoundPage({ params }: Props) {
   if (!page) notFound();
 
   const { entry, guide, worksheet } = page;
-  const name = entry?.name ?? guide!.name;
+  const name = entry?.name ?? guide?.name ?? worksheet?.name ?? "Compound";
   const regimen = guide ? undefined : getRegimen(page.canonical);
   const related = entry
     ? library
@@ -219,9 +223,9 @@ export default async function CompoundPage({ params }: Props) {
             {guide || worksheet ? (
               <ReconCalculator
                 compoundName={name}
-                defaultVialMg={worksheet?.vialMg ?? guide!.defaultVialMg}
-                defaultWaterMl={worksheet?.typicalWaterMl ?? guide!.defaultWaterMl}
-                defaultDoseMcg={worksheet?.doseMcg ?? guide!.startDoseMcg}
+                defaultVialMg={worksheet?.vialMg ?? guide?.defaultVialMg ?? 10}
+                defaultWaterMl={worksheet?.typicalWaterMl ?? guide?.defaultWaterMl ?? 2}
+                defaultDoseMcg={worksheet?.doseMcg ?? guide?.startDoseMcg ?? 250}
               />
             ) : null}
 

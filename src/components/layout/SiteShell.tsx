@@ -6,7 +6,7 @@ import { DesktopOnInApp } from "@/components/layout/AppRoute";
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
     // On phones the tab bar is fixed to the bottom, so the page clears it.
-    <div className="flex min-h-full flex-col pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
+    <div className="flex min-h-full flex-col pb-[calc(4.25rem+env(safe-area-inset-bottom))] md:pb-0">
       <Header />
       <main id="main" className="flex-1">
         {children}

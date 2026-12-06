@@ -45,7 +45,7 @@ export function WaitlistForm({ id, tone = "light" }: { id?: string; tone?: "ligh
     return (
       <div id={id} className={`rounded-3xl border p-6 ${dark ? "border-white/20 bg-white/10" : "border-rule bg-sheet"}`} role="status">
         <p className="text-xl">You&apos;re on the list.</p>
-        <p className={`mt-2 ${dark ? "text-white/70" : "text-mute"}`}>We&apos;ll email you once, the day Aevum Labs opens.</p>
+        <p className={`mt-2 ${dark ? "text-white/70" : "text-mute"}`}>We&apos;ll email you once, the day Aevum Biolabs opens.</p>
       </div>
     );
   }

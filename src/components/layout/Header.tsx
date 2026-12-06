@@ -1,66 +1,55 @@
 import Link from "next/link";
 import { AccountLink } from "@/components/layout/AccountLink";
+import { BrandMark } from "@/components/layout/BrandMark";
 import { SiteOnly } from "@/components/layout/AppRoute";
 
-/** Peptide Protocols, with the calculator under it, sits after the first three. */
+/** Peptides and Labs lead; everything else follows. Supplements lives under Protocols. */
 const links = [
-  { href: "/today", label: "Today" },
-  { href: "/train", label: "Training" },
-  { href: "/ai", label: "Aevum AI" },
+  { href: "/peptides", label: "Peptides" },
   { href: "/labs", label: "Labs" },
-  { href: "/supplements", label: "Supplements" },
-  { href: "/app", label: "Get the app" },
+  { href: "/today", label: "Today" },
+  { href: "/ai", label: "Aevum AI" },
 ];
 
-const navLink = "text-[0.8rem] font-semibold uppercase tracking-[0.02em] text-ink/80 no-underline hover:text-ink";
+const navLink = "text-[0.85rem] font-medium text-mute no-underline hover:text-ink";
+const navLead = "text-[0.85rem] font-semibold text-ink no-underline hover:text-pine";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-rule bg-paper/70 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-rule bg-paper/90 pt-[env(safe-area-inset-top)] backdrop-blur-md">
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:bg-sheet focus:px-3 focus:py-2"
       >
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-3 sm:px-6 md:py-4">
-        <Link
-          href="/"
-          className="flex items-baseline text-xl font-light uppercase tracking-[0.28em] text-ink no-underline"
-          aria-label="Aevum Protocols home"
-        >
-          {/* Crossbar-less A, drawn so it matches Figtree's light cap height. */}
-          <svg
-            aria-hidden
-            viewBox="0 0 10 10"
-            className="mr-[0.28em] h-[0.7em] w-[0.72em] self-center overflow-visible"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="0.9"
-            strokeLinejoin="miter"
-          >
-            <path d="M0.4 10 L5 0.3 L9.6 10" />
-          </svg>
-          <span aria-hidden>evum</span>
-        </Link>
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-x-4 px-4 py-2.5 sm:px-6 md:py-4">
+        <BrandMark />
         <SiteOnly>
-          <Link href="/today" className="btn-primary !min-h-0 !px-5 !py-2.5 lg:order-last">
-            Start today
+          <Link
+            href="/peptides"
+            className="btn-primary !hidden !min-h-10 !px-5 !py-2 md:!inline-flex"
+          >
+            Browse peptides
           </Link>
         </SiteOnly>
         <nav
           aria-label="Primary"
           className="hidden w-full flex-wrap items-center gap-x-5 gap-y-1 md:flex lg:w-auto lg:gap-x-8"
         >
-          {links.slice(0, 3).map((link) => (
-            <Link key={link.href} href={link.href} className={navLink}>
+          {links.slice(0, 2).map((link) => (
+            <Link key={link.href} href={link.href} className={navLead}>
               {link.label}
+              {link.href === "/labs" ? (
+                <span className="ml-1.5 rounded-full bg-pine/10 px-1.5 py-0.5 text-[0.65rem] font-semibold uppercase tracking-[0.08em] text-pine">
+                  Soon
+                </span>
+              ) : null}
             </Link>
           ))}
-          {/* Peptide Protocols opens on hover or keyboard focus; no script needed. */}
           <div className="group relative">
             <Link href="/peptides" className={navLink} aria-haspopup="true">
-              Peptide Protocols
+              Protocols
             </Link>
             <div className="invisible absolute left-0 top-full z-50 pt-3 opacity-0 transition-opacity group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
               <div className="min-w-52 rounded-2xl border border-rule bg-sheet p-2 shadow-lg">
@@ -70,10 +59,16 @@ export function Header() {
                 <Link href="/calculator" className="block rounded-xl px-3 py-2.5 text-sm text-ink no-underline hover:bg-panel">
                   Vial calculator
                 </Link>
+                <Link href="/stacks" className="block rounded-xl px-3 py-2.5 text-sm text-ink no-underline hover:bg-panel">
+                  Stacks
+                </Link>
+                <Link href="/supplements" className="block rounded-xl px-3 py-2.5 text-sm text-ink no-underline hover:bg-panel">
+                  Supplements
+                </Link>
               </div>
             </div>
           </div>
-          {links.slice(3).map((link) => (
+          {links.slice(2).map((link) => (
             <Link key={link.href} href={link.href} className={navLink}>
               {link.label}
             </Link>
