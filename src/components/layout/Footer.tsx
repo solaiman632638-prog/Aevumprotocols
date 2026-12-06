@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/layout/BrandMark";
+import { storeHome } from "@/lib/data/protocols";
 
 export function Footer() {
   return (
@@ -15,8 +16,16 @@ export function Footer() {
             </Link>
             .
           </p>
+          <p className="mt-3 text-sm text-mute">
+            Vials and reconstitution supplies from{" "}
+            <a href={storeHome} target="_blank" rel="noopener" className="font-medium text-pine-deep underline decoration-rule underline-offset-2">
+              NovaEvum, our peptide store
+            </a>
+            .
+          </p>
         </div>
         <nav aria-label="Legal" className="flex flex-wrap gap-x-5 gap-y-1 text-xs text-mute">
+          <a href={storeHome} target="_blank" rel="noopener" className="text-mute no-underline hover:text-ink">Shop NovaEvum</a>
           <Link href="/labs" className="text-mute no-underline hover:text-ink">Labs</Link>
           <Link href="/privacy" className="text-mute no-underline hover:text-ink">Privacy</Link>
           <Link href="/terms" className="text-mute no-underline hover:text-ink">Terms</Link>

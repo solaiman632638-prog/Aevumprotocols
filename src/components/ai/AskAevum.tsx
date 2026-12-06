@@ -8,7 +8,8 @@ import { getCompound } from "@/lib/peptides/catalog";
 import type { DayState } from "@/lib/today/types";
 import type { RegimenEntry } from "@/lib/regimen/calculations";
 
-type Turn = { role: "user" | "assistant"; content: string; answer?: AevumAnswer };
+type ShopLink = { name: string; url: string };
+type Turn = { role: "user" | "assistant"; content: string; answer?: AevumAnswer; shop?: ShopLink[] };
 
 const SUGGESTIONS = [
   "What does BPC-157 do?",
@@ -102,7 +103,7 @@ export function AskAevum() {
       if (!response.ok) throw new Error(data?.error ?? "Aevum AI couldn't complete this analysis.");
       setTurns((current) => [
         ...current,
-        { role: "assistant", content: data.answer.answer, answer: data.answer as AevumAnswer },
+        { role: "assistant", content: data.answer.answer, answer: data.answer as AevumAnswer, shop: (data.shop as ShopLink[] | undefined) ?? [] },
       ]);
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "Aevum AI couldn't complete this analysis.");
@@ -145,7 +146,7 @@ export function AskAevum() {
           ) : (
             <article key={index} className="rounded-3xl border border-rule bg-sheet p-5 sm:p-7">
               <p className="eyebrow">Aevum AI</p>
-              <div className="mt-4">{turn.answer ? <AnswerCards answer={turn.answer} /> : turn.content}</div>
+              <div className="mt-4">{turn.answer ? <AnswerCards answer={turn.answer} shop={turn.shop} /> : turn.content}</div>
             </article>
           ),
         )}

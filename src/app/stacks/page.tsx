@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getProtocol, stacks } from "@/lib/data/protocols";
+import { getProtocol, stacks, storeUrl } from "@/lib/data/protocols";
 
 export const metadata: Metadata = {
   title: "Stacks",
@@ -43,6 +43,25 @@ export default function StacksPage() {
                 );
               })}
             </ul>
+            <p className="mt-4 text-sm text-mute">
+              Get the vials at NovaEvum:{" "}
+              {stack.compounds
+                .map((slug) => getProtocol(slug))
+                .filter((protocol) => protocol !== undefined)
+                .map((protocol, index) => (
+                  <span key={protocol.slug}>
+                    {index > 0 ? ", " : null}
+                    <a
+                      href={storeUrl(protocol.slug)}
+                      target="_blank"
+                      rel="noopener"
+                      className="text-pine-deep underline decoration-rule underline-offset-2 hover:decoration-pine"
+                    >
+                      {protocol.name}
+                    </a>
+                  </span>
+                ))}
+            </p>
             <ul className="mt-4 list-disc space-y-1 pl-5 text-sm text-mute">
               {stack.notes.map((note) => (
                 <li key={note}>{note}</li>

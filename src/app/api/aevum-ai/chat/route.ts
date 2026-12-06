@@ -13,6 +13,7 @@ import { checkRateLimit } from "@/lib/aevum-ai/rate-limit";
 import { AEVUM_SYSTEM_PROMPT, REGIMEN_RULE } from "@/lib/aevum-ai/system-prompt";
 import { detectRedFlags, URGENT_BANNER } from "@/lib/health/red-flags";
 import { MissingKeyError, openaiClient } from "@/lib/openai/client";
+import { shopFor } from "@/lib/data/compounds";
 import { calculateExposure, describeExposure, type RegimenEntry } from "@/lib/regimen/calculations";
 
 export const runtime = "nodejs";
@@ -109,10 +110,17 @@ export async function POST(request: Request) {
     { role: "user" as const, content: `${context}\n\nQUESTION: ${parsed.message}` },
   ];
 
+  // Store links for compounds the question is about, built here rather than by the model.
+  const shop = evidence
+    .map((item) => item.profile)
+    .filter((profile) => profile !== null)
+    .map((profile) => ({ name: profile.name, url: shopFor(profile.slug) }))
+    .filter((link): link is { name: string; url: string } => Boolean(link.url));
+
   try {
     const client = openaiClient();
     const answer = await ask(client, input);
-    return NextResponse.json({ answer, urgent: false });
+    return NextResponse.json({ answer, urgent: false, shop });
   } catch (error) {
     if (error instanceof MissingKeyError) {
       return NextResponse.json({ error: "Aevum AI is not configured on this deployment." }, { status: 503 });

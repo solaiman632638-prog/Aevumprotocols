@@ -55,9 +55,14 @@ export default async function CompoundPage({ params }: Props) {
 
       <div className="mt-4 flex flex-wrap gap-2">
         {worksheet ? (
-          <span className="rounded-full border border-pine px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-pine-deep">
-            On NovaEvum
-          </span>
+          <a
+            href={storeUrl(worksheet.slug)}
+            target="_blank"
+            rel="noopener"
+            className="rounded-full border border-pine px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-pine-deep no-underline hover:bg-pine hover:text-on-accent"
+          >
+            On NovaEvum ↗
+          </a>
         ) : null}
         {guide ? (
           <span className="rounded-full border border-rule px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-mute">
@@ -214,8 +219,8 @@ export default async function CompoundPage({ params }: Props) {
                 <p className="mt-2 text-sm text-mute">
                   {worksheet.vialLabel ?? `${worksheet.vialMg} mg`} vial, with the reconstitution math below.
                 </p>
-                <a href={storeUrl(worksheet.slug)} className="btn-primary mt-4" rel="noreferrer" target="_blank">
-                  View on NovaEvum
+                <a href={storeUrl(worksheet.slug)} className="btn-primary mt-4" rel="noopener" target="_blank">
+                  Buy {name} at NovaEvum
                 </a>
               </div>
             ) : null}

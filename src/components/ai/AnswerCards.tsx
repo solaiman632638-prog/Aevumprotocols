@@ -28,10 +28,13 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 /** One answer, rendered as sections rather than a wall of text. */
-export function AnswerCards({ answer }: { answer: AevumAnswer }) {
+export function AnswerCards({ answer, shop = [] }: { answer: AevumAnswer; shop?: { name: string; url: string }[] }) {
+  // Only a real red flag (the server's own check) gets the red box. The model
+  // also lists warning signs on ordinary answers; those go under "Seek care if".
+  const urgent = answer.classification.type === "urgent_flag" || answer.risk.level === "urgent";
   return (
     <div className="space-y-6">
-      {answer.urgentRedFlags.length > 0 ? (
+      {urgent && answer.urgentRedFlags.length > 0 ? (
         <div className="rounded-3xl border-2 border-warn bg-warn-tint p-5 text-warn sm:p-6">
           <p className="eyebrow !text-warn">Urgent</p>
           <h3 className="mt-2 font-display text-2xl font-light tracking-[-0.02em]">
@@ -59,8 +62,8 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
                 <p className="mt-1 text-sm text-mute">
                   {item.reportedAmount} · {item.reportedFrequency}
                 </p>
-                <p className="mt-2 text-lg" style={{ fontFamily: "var(--font-readout)" }}>
-                  {item.weeklyTotal}
+                <p className="mt-3 text-sm text-mute">
+                  <span className="text-lg font-semibold tabular-nums text-ink">{item.weeklyTotal.replace(/\s*(\/\s*week|per\s+week|weekly|a\s+week)\.?\s*$/i, "")}</span> per week
                 </p>
               </li>
             ))}
@@ -68,7 +71,7 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
         </Section>
       ) : null}
 
-      {answer.urgentRedFlags.length === 0 ? (
+      {!urgent ? (
         <Section title="Risk review">
           <p className={`inline-flex rounded-full border px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] ${riskTone[answer.risk.level] ?? riskTone.unknown}`}>
             {answer.risk.level}
@@ -136,6 +139,12 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
         </Section>
       ) : null}
 
+      {!urgent && answer.urgentRedFlags.length > 0 ? (
+        <Section title="Seek care if">
+          <Bullets items={answer.urgentRedFlags} />
+        </Section>
+      ) : null}
+
       {answer.monitoringConsiderations.length > 0 ? (
         <Section title="Monitoring">
           <Bullets items={answer.monitoringConsiderations} />
@@ -151,6 +160,25 @@ export function AnswerCards({ answer }: { answer: AevumAnswer }) {
       {answer.clinicianQuestions.length > 0 ? (
         <Section title="Worth asking a clinician">
           <Bullets items={answer.clinicianQuestions} />
+        </Section>
+      ) : null}
+
+      {shop.length > 0 && !urgent ? (
+        <Section title="On NovaEvum">
+          <ul className="flex flex-wrap gap-2">
+            {shop.map((item) => (
+              <li key={item.url}>
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex rounded-full border border-pine px-3 py-1.5 text-sm text-pine-deep no-underline hover:bg-pine hover:text-on-accent"
+                >
+                  {item.name} at NovaEvum ↗
+                </a>
+              </li>
+            ))}
+          </ul>
         </Section>
       ) : null}
 

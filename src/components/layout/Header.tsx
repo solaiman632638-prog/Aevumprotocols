@@ -3,6 +3,7 @@ import { AccountLink } from "@/components/layout/AccountLink";
 import { JoinLink } from "@/components/layout/JoinLink";
 import { BrandMark } from "@/components/layout/BrandMark";
 import { SiteOnly } from "@/components/layout/AppRoute";
+import { storeHome } from "@/lib/data/protocols";
 
 /** Peptides and Labs lead; everything else follows. Supplements lives under Protocols. */
 const links = [
@@ -65,6 +66,9 @@ export function Header() {
                 <Link href="/supplements" className="block rounded-xl px-3 py-2.5 text-sm text-ink no-underline hover:bg-panel">
                   Supplements
                 </Link>
+                <a href={storeHome} target="_blank" rel="noopener" className="mt-1 block rounded-xl border-t border-rule px-3 py-2.5 text-sm font-medium text-pine-deep no-underline hover:bg-panel">
+                  Shop at NovaEvum ↗
+                </a>
               </div>
             </div>
           </div>

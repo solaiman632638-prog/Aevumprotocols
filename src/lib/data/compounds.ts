@@ -1,6 +1,6 @@
 import { getGuide, guides, type Guide } from "@/lib/data/guides";
 import { getEntry, library, statusName, systemName, type LibraryEntry, type StatusSlug, type SystemSlug } from "@/lib/data/library";
-import { getProtocol, protocols } from "@/lib/data/protocols";
+import { getProtocol, protocols, storeUrl } from "@/lib/data/protocols";
 import type { CategorySlug, Protocol } from "@/lib/types";
 
 /**
@@ -18,6 +18,8 @@ export type CompoundRow = {
   score?: number;
   hasProtocol: boolean;
   stocked: boolean;
+  /** NovaEvum product page, when the store carries it. */
+  shopUrl?: string;
   /** Extra text the search box matches. */
   keywords: string;
 };
@@ -42,6 +44,12 @@ const categorySystem: Record<CategorySlug, SystemSlug> = {
 /** The protocol that belongs to a monograph: same slug first, then a linked one. */
 function primaryGuide(slug: string): Guide | undefined {
   return getGuide(slug) ?? guides.find((guide) => guide.librarySlug === slug);
+}
+
+/** NovaEvum product page for a compound, when the store carries it. */
+export function shopFor(slug: string): string | undefined {
+  const worksheet = worksheetFor(slug);
+  return worksheet ? storeUrl(worksheet.slug) : undefined;
 }
 
 function worksheetFor(slug: string): Protocol | undefined {
@@ -78,6 +86,7 @@ export const compoundRows: CompoundRow[] = [
       score: entry.researchScore,
       hasProtocol: Boolean(guide),
       stocked: Boolean(worksheetFor(entry.slug)),
+      shopUrl: shopFor(entry.slug),
       keywords: [...entry.synonyms, entry.indication, ...entry.effects, guide?.typical ?? ""].join(" "),
     };
   }),
@@ -94,6 +103,7 @@ export const compoundRows: CompoundRow[] = [
       score: entry?.researchScore,
       hasProtocol: true,
       stocked: Boolean(worksheetFor(guide.slug)),
+      shopUrl: shopFor(guide.slug),
       keywords: [...(entry?.synonyms ?? []), guide.typical, ...(entry?.effects ?? [])].join(" "),
     };
   }),
@@ -108,6 +118,7 @@ export const compoundRows: CompoundRow[] = [
     score: protocol.researchScore,
     hasProtocol: false,
     stocked: true,
+    shopUrl: storeUrl(protocol.slug),
     keywords: [...protocol.synonyms, protocol.summary].join(" "),
   })),
 ].sort((a, b) => a.name.localeCompare(b.name));

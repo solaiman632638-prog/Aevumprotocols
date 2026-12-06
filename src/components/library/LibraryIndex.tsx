@@ -113,7 +113,17 @@ export function LibraryIndex({ rows }: { rows: CompoundRow[] }) {
                     <Link href={`/peptides/${row.slug}`} className="font-medium text-pine-deep no-underline hover:underline">
                       {row.name}
                     </Link>
-                    {row.stocked ? (
+                    {row.stocked && row.shopUrl ? (
+                      <a
+                        href={row.shopUrl}
+                        target="_blank"
+                        rel="noopener"
+                        title={`Shop ${row.name} at NovaEvum`}
+                        className="ml-2 inline-block whitespace-nowrap rounded-full border border-pine px-1.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-[0.12em] text-pine-deep no-underline hover:bg-pine hover:text-on-accent"
+                      >
+                        NovaEvum ↗
+                      </a>
+                    ) : row.stocked ? (
                       <span className="ml-2 rounded-full border border-pine px-1.5 py-0.5 text-[0.6rem] font-bold uppercase tracking-[0.12em] text-pine-deep">
                         NovaEvum
                       </span>

@@ -94,6 +94,9 @@ export function TabBar() {
                   {link.label}
                 </Link>
               ))}
+              <a href="https://www.novaevum.ca" target="_blank" rel="noopener" className="flex min-h-14 items-center rounded-2xl px-4 text-lg text-pine-deep no-underline active:bg-panel">
+                Shop at NovaEvum ↗
+              </a>
               <AccountLink className="flex min-h-14 items-center rounded-2xl px-4 text-lg text-ink no-underline active:bg-panel" />
             </motion.nav>
           </>
