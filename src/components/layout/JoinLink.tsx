@@ -24,3 +24,13 @@ export function JoinLink({ className, accentClassName }: { className: string; ac
     </Link>
   );
 }
+
+/** Footer entry: "Create account" for visitors, "Account" for members. Both open /account. */
+export function FooterAccountLink({ className }: { className: string }) {
+  const { signedIn } = useJoinLink();
+  return (
+    <Link href="/account" className={className}>
+      {signedIn ? "Account" : "Create account"}
+    </Link>
+  );
+}
