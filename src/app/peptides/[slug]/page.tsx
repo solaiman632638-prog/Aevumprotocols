@@ -54,16 +54,6 @@ export default async function CompoundPage({ params }: Props) {
       <h1 className="mt-2 font-display text-5xl font-light leading-[0.95] tracking-[-0.035em] sm:text-7xl">{name}</h1>
 
       <div className="mt-4 flex flex-wrap gap-2">
-        {worksheet ? (
-          <a
-            href={storeUrl(worksheet.slug)}
-            target="_blank"
-            rel="noopener"
-            className="rounded-full border border-pine px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-pine-deep no-underline hover:bg-pine hover:text-on-accent"
-          >
-            On NovaEvum ↗
-          </a>
-        ) : null}
         {guide ? (
           <span className="rounded-full border border-rule px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] text-mute">
             Full protocol
