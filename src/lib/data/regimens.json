@@ -1,1 +1,2009 @@
-[]
+[
+  {
+    "slug": "abaloparatide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Treatment of postmenopausal women with osteoporosis at high risk for fracture.",
+      "TYMLOS (abaloparatide) injection: recommended dosage is 80 mcg subcutaneously once daily.",
+      "Use for more than 2 years during a patient's lifetime is not recommended."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed - TYMLOS",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8"
+      }
+    ]
+  },
+  {
+    "slug": "adipotide",
+    "basis": "trial",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "The trial enrolled people with obesity and metastatic prostate cancer.",
+      "The registered starting dose of Prohibitin-TP01 was 0.03 mg/kg once daily for 28 days."
+    ],
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov, NCT01262664",
+        "url": "https://clinicaltrials.gov/study/NCT01262664?a=34&tab=researcher"
+      }
+    ]
+  },
+  {
+    "slug": "ahk-cu",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Researchers tested isolated human hair follicles and cultured cells, not treatment in people."
+    ],
+    "sources": [
+      {
+        "label": "Human hair follicle study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17703734/"
+      }
+    ]
+  },
+  {
+    "slug": "aicar",
+    "basis": "trial",
+    "route": "Intravenous infusion",
+    "lines": [
+      "Intermediate- to high-risk patients undergoing nonemergency, on-pump CABG received acadesine.",
+      "Acadesine was infused at 0.1 mg/kg per minute for 7 hours, beginning just before anesthesia induction.",
+      "Study drug was also added to cardioplegic solutions."
+    ],
+    "sources": [
+      {
+        "label": "JAMA, RED-CABG trial (2012)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22782417/"
+      }
+    ]
+  },
+  {
+    "slug": "ara-290",
+    "basis": "trial",
+    "route": "Subcutaneous",
+    "lines": [
+      "Patients with sarcoidosis-associated small nerve fiber loss and damage received ARA 290.",
+      "ARA 290 was administered at 4 mg daily for 28 days."
+    ],
+    "sources": [
+      {
+        "label": "ARA 290 sarcoidosis trial, Molecular Medicine",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3883966/"
+      }
+    ]
+  },
+  {
+    "slug": "argireline",
+    "basis": "cosmetic",
+    "route": "Topical skin care",
+    "lines": [
+      "Lubrizol recommends 2–5% Argireline Amplified peptide solution in skin-care formulas.",
+      "The percentage refers to the commercial solution applied in the finished product, not pure peptide."
+    ],
+    "sources": [
+      {
+        "label": "Lubrizol Argireline Amplified peptide solution",
+        "url": "https://www.lubrizol.com/solutions/products/beauty/detail-pages/argireline-amplified-peptide-solution"
+      }
+    ]
+  },
+  {
+    "slug": "atosiban",
+    "basis": "label",
+    "route": "Intravenous",
+    "lines": [
+      "Tractocile delays imminent preterm birth in eligible pregnant adults.",
+      "Start with 6.75 mg over 1 minute, then immediately infuse 300 micrograms/min for three hours.",
+      "Continue at 100 micrograms/min for up to 45 hours. Total treatment must not exceed 48 hours."
+    ],
+    "sources": [
+      {
+        "label": "EMA Tractocile SmPC",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/tractocile-epar-product-information_en.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "b7-33",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Myocardial infarction-related cardiac remodeling: no published human B7-33 dose was verified.",
+      "The cited B7-33 study was conducted in mice, not humans."
+    ],
+    "sources": [
+      {
+        "label": "B7-33, J Am Heart Assoc.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7428518/"
+      }
+    ]
+  },
+  {
+    "slug": "belantamab-mafodotin",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "Adults with relapsed or refractory multiple myeloma after at least two prior therapy lines, including a proteasome inhibitor and immunomodulatory agent.",
+      "BLENREP (belantamab mafodotin-blmf) starts at 2.5 mg/kg actual body weight intravenously over approximately 30 minutes every 3 weeks with bortezomib and dexamethasone.",
+      "Combination for the first 8 cycles; then BLENREP 2.5 mg/kg every 3 weeks alone until progression or unacceptable toxicity."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed BLENREP",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=aef7c34c-fef8-407c-99c0-a68aded53c60&type=display"
+      }
+    ]
+  },
+  {
+    "slug": "brilacidin",
+    "basis": "trial",
+    "route": "Intravenous",
+    "lines": [
+      "Adults with acute bacterial skin and skin structure infections received brilacidin.",
+      "Regimens were 0.6 mg/kg once, 0.8 mg/kg once, or 0.6 mg/kg on Day 1 followed by 0.3 mg/kg on Days 2 and 3."
+    ],
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov NCT02052388: Brilacidin",
+        "url": "https://clinicaltrials.gov/study/NCT02052388"
+      }
+    ]
+  },
+  {
+    "slug": "bronchogen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited research examined bronchial epithelial cells."
+    ],
+    "sources": [
+      {
+        "label": "Bronchial cell research, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376556/"
+      }
+    ]
+  },
+  {
+    "slug": "calcitonin-salmon",
+    "basis": "label",
+    "route": "Subcutaneous or intramuscular injection",
+    "lines": [
+      "Hypercalcemia: MIACALCIN (calcitonin salmon) injection.",
+      "Starting dose: 4 USP Units/kg body weight every 12 hours.",
+      "If response is unsatisfactory after one or two days, increase to 8 USP Units/kg every 12 hours.",
+      "If still unsatisfactory after two more days, increase to a maximum of 8 USP Units/kg every 6 hours."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed MIACALCIN injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26caf31f-7f7c-48a8-a1ac-35d2ceefda2b"
+      }
+    ]
+  },
+  {
+    "slug": "cardiogen-aedr",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The review describes preclinical research on cardiac injury."
+    ],
+    "sources": [
+      {
+        "label": "Cardiovascular peptide review, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42935327/"
+      }
+    ]
+  },
+  {
+    "slug": "carfilzomib",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For relapsed or refractory multiple myeloma, this schedule combines Kyprolis with lenalidomide and dexamethasone.",
+      "Start at 20 mg/m² on days 1 and 2. If tolerated, increase to 27 mg/m² from day 8.",
+      "In cycles 1 through 12, doses fall on days 1, 2, 8, 9, 15 and 16 of each 28-day cycle.",
+      "From cycle 13, give doses on days 1, 2, 15 and 16. Stop Kyprolis after cycle 18."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed - KYPROLIS (carfilzomib)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea66eb30-e665-4693-99a1-a9d3b4bbe2d6"
+      }
+    ]
+  },
+  {
+    "slug": "cartalax",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "cerebrolysin",
+    "basis": "trial",
+    "route": "Intravenous infusion",
+    "lines": [
+      "In early rehabilitation after ischemic stroke, participants received 30 mL of Cerebrolysin daily for 21 days.",
+      "Treatment began 24 to 72 hours after stroke onset. Each infusion lasted 20 minutes."
+    ],
+    "sources": [
+      {
+        "label": "Cerebrolysin, Stroke",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4689177/pdf/str-47-151.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "chonluten",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A review discusses the EDR sequence but does not establish dosing for this preparation."
+    ],
+    "sources": [
+      {
+        "label": "Short peptide review, PMC",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33396470/"
+      }
+    ]
+  },
+  {
+    "slug": "copper-64-dotatate",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For PET imaging of somatostatin receptor-positive neuroendocrine tumors, the adult Detectnet dose is 148 MBq (4 mCi).",
+      "Inject over approximately 1 minute. Begin imaging 45 to 90 minutes later."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed Detectnet",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f898c8a7-beb7-4318-a8ea-6f058d69342b"
+      }
+    ]
+  },
+  {
+    "slug": "cortagen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A study examined chromatin in lymphocytes from older adults, not a clinical dosing regimen."
+    ],
+    "sources": [
+      {
+        "label": "Lymphocyte chromatin study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15085253/"
+      }
+    ]
+  },
+  {
+    "slug": "cosyntropin",
+    "basis": "label",
+    "route": "Intravenous or intramuscular injection",
+    "lines": [
+      "For adult testing for adrenal insufficiency, the Cortrosyn dose is 0.25 mg.",
+      "Measure cortisol before injection and exactly 30 and 60 minutes afterward."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed CORTROSYN",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=746856e9-3930-4f6a-b8e6-a03845d6dd0b"
+      }
+    ]
+  },
+  {
+    "slug": "ct-388",
+    "basis": "trial",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Adults with obesity or overweight and at least one weight-related comorbidity, without type 2 diabetes.",
+      "CT-388 was given once weekly by subcutaneous injection, titrated up to 24 mg."
+    ],
+    "sources": [
+      {
+        "label": "Roche CT-388 Phase II release",
+        "url": "https://www.roche.com/media/releases/med-cor-2026-01-27"
+      }
+    ]
+  },
+  {
+    "slug": "cyclosporine",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "For adult psoriasis, Neoral starts at 2.5 mg/kg/day in two divided doses.",
+      "If improvement is insufficient after at least 4 weeks, increase by about 0.5 mg/kg/day at 2-week intervals.",
+      "Maximum: 4.0 mg/kg/day. Once stable, reduce to the lowest effective dose.",
+      "Continuous treatment beyond one year is not recommended."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed Neoral",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ea290c7-42d1-433a-ab75-c2e353442b62"
+      }
+    ]
+  },
+  {
+    "slug": "dapiglutide",
+    "basis": "trial",
+    "route": "Subcutaneous",
+    "lines": [
+      "Obesity: Participants with obesity received once-weekly subcutaneous dapiglutide for 12 weeks.",
+      "The 4 mg group started at 2 mg and increased to 4 mg after three weeks.",
+      "The 6 mg group started at 2 mg, increased to 4 mg after three weeks, then 6 mg after six weeks."
+    ],
+    "sources": [
+      {
+        "label": "Zealand Pharma DREAM dapiglutide",
+        "url": "https://apnews.com/press-release/globenewswire-mobile/clinical-trials-medication-cffda9b2feb76331c7f8bda8867cd31d"
+      }
+    ]
+  },
+  {
+    "slug": "daptomycin",
+    "basis": "label",
+    "route": "Intravenous",
+    "lines": [
+      "For complicated skin infections in adults with creatinine clearance of at least 30 mL/min, Cubicin RF is given intravenously.",
+      "The dose is 4 mg/kg every 24 hours for 7 to 14 days."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed CUBICIN RF",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0b1a8885-2198-4a0e-8105-0c76c1cba6c2"
+      }
+    ]
+  },
+  {
+    "slug": "dasiglucagon",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For severe hypoglycemia in adults with diabetes, give a single 0.6 mg dose of Zegalogue.",
+      "If there is no response after 15 minutes, another 0.6 mg may be given using a new device.",
+      "Each device is for single use only."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed ZEGALOGUE (dasiglucagon) injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6c32b47-c47c-4a7f-8d4d-23578f663217"
+      }
+    ]
+  },
+  {
+    "slug": "daxibotulinumtoxina",
+    "basis": "label",
+    "route": "Intramuscular",
+    "lines": [
+      "Glabellar lines in adults: DAXXIFY is given as 40 Units per treatment session.",
+      "The dose is divided into five injections of 8 Units each.",
+      "Do not administer more frequently than every three months; the label does not specify titration or maintenance dosing."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed DAXXIFY",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3aaa6e14-a3f7-4fb2-b9f9-d3a9c3ae1f74"
+      }
+    ]
+  },
+  {
+    "slug": "decapeptide-12",
+    "basis": "study",
+    "route": "Topical cream",
+    "lines": [
+      "A study in women with mild-to-moderate melasma tested a regimen including 0.01% decapeptide-12 cream.",
+      "Participants also used a cleanser, glycolic acid lotion and sunscreen over 16 weeks."
+    ],
+    "sources": [
+      {
+        "label": "J Drugs Dermatol / decapeptide-12 system",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23839199/"
+      }
+    ]
+  },
+  {
+    "slug": "degarelix",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For advanced prostate cancer, Firmagon starts at 240 mg as two injections of 120 mg each.",
+      "Maintenance is 80 mg every 28 days, starting 28 days after the initial dose.",
+      "A healthcare professional injects it only in the abdomen."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed FIRMAGON",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ab11dd8a-0fd9-4013-89ab-e114557c7e4b"
+      }
+    ]
+  },
+  {
+    "slug": "desmopressin",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "Adults with central diabetes insipidus start desmopressin acetate tablets at 0.05 mg two times a day.",
+      "The dose is individually adjusted; most patients’ optimal dosage is 0.1 mg to 0.8 mg daily in divided doses.",
+      "Total daily dosage may be adjusted within 0.1 mg to 1.2 mg, divided into two or three daily doses."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed Desmopressin Acetate Tablets",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36d2d6cf-058f-64f0-0a31-de81328c8b54"
+      }
+    ]
+  },
+  {
+    "slug": "difelikefalin",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For moderate to severe itching associated with chronic kidney disease, adults on hemodialysis receive Korsuva.",
+      "The dose is 0.5 mcg/kg of target dry body weight at the end of each hemodialysis treatment.",
+      "Administer within 4 hours of filling the syringe."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed KORSUVA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7b81f2-0fd3-47cb-8b0f-185e07f19c87"
+      }
+    ]
+  },
+  {
+    "slug": "dihexa",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited table lists experimental animal doses only."
+    ],
+    "sources": [
+      {
+        "label": "Dihexa preclinical dosing table, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8916541/table/T4/"
+      }
+    ]
+  },
+  {
+    "slug": "donanemab",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For early symptomatic Alzheimer’s disease, Kisunla is infused every four weeks.",
+      "The first three doses are 350 mg, 700 mg and 1,050 mg, in that order.",
+      "From infusion 4 onward, the dose is 1,400 mg. Each infusion lasts about 30 minutes.",
+      "Consider stopping when amyloid PET shows minimal plaque levels."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed KISUNLA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+      }
+    ]
+  },
+  {
+    "slug": "dulaglutide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Adults with type 2 diabetes mellitus: TRULICITY is used with diet and exercise to improve glycemic control.",
+      "Starting dose is 0.75 mg once weekly; after 4 weeks, the dosage may increase to 1.5 mg once weekly.",
+      "If needed, increase by 1.5 mg after at least 4 weeks on the current dosage; maximum recommended dosage is 4.5 mg once weekly."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed – TRULICITY (dulaglutide)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=463050bd-2b1c-40f5-b3c3-0a04bb433309"
+      }
+    ]
+  },
+  {
+    "slug": "ecnoglutide",
+    "basis": "trial",
+    "route": "Subcutaneous",
+    "lines": [
+      "Adults in China with overweight or obesity without diabetes were studied for weight management.",
+      "Participants received ecnoglutide 1.2 mg, 1.8 mg, or 2.4 mg once weekly."
+    ],
+    "sources": [
+      {
+        "label": "The Lancet Diabetes & Endocrinology: ecnoglutide",
+        "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(25)00141-X/fulltext"
+      }
+    ]
+  },
+  {
+    "slug": "efinopegdutide",
+    "basis": "trial",
+    "route": "Subcutaneous",
+    "lines": [
+      "Adults with nonalcoholic fatty liver disease received efinopegdutide.",
+      "The trial used 10 mg once weekly for 24 weeks."
+    ],
+    "sources": [
+      {
+        "label": "PubMed (efinopegdutide)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355043/?tool=bestpractice.com"
+      }
+    ]
+  },
+  {
+    "slug": "elsiglutide",
+    "basis": "trial",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "A trial tested elsiglutide to prevent chemotherapy-related diarrhea in people with colorectal cancer.",
+      "Participants received 10, 20 or 40 mg once daily for 4 consecutive days."
+    ],
+    "sources": [
+      {
+        "label": "EU Clinical Trials Register: Elsiglutide",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2014-000998-39/results"
+      }
+    ]
+  },
+  {
+    "slug": "enfuvirtide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "For treatment-experienced adults with HIV-1 replication despite ongoing antiretroviral therapy.",
+      "The labeled adult dose is 90 mg (1 mL) injected subcutaneously twice daily.",
+      "Inject into the upper arm, anterior thigh, or abdomen; reconstituted FUZEON must be used within 24 hours."
+    ],
+    "sources": [
+      {
+        "label": "FDA DailyMed: Fuzeon (enfuvirtide)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6935e846-d5a1-49e5-89a2-f8ebe4d5590d"
+      }
+    ]
+  },
+  {
+    "slug": "exenatide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "For adults with type 2 diabetes, Byetta starts at 5 mcg twice daily.",
+      "After 1 month, the dose may increase to 10 mcg twice daily based on response.",
+      "Inject within 60 minutes before the morning and evening meals, never after a meal."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed BYETTA (exenatide)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=751747da-7c1f-41ad-b1a6-a6d920f70599"
+      }
+    ]
+  },
+  {
+    "slug": "fgl-peptide",
+    "basis": "trial",
+    "route": "Intranasal",
+    "lines": [
+      "Healthy male volunteers received the FGL peptide in a safety study.",
+      "The single intranasal doses tested were 25, 100 and 200 mg."
+    ],
+    "sources": [
+      {
+        "label": "Clin Pharmacokinet: FGL L",
+        "url": "https://link.springer.com/article/10.2165/00003088-200746040-00007"
+      }
+    ]
+  },
+  {
+    "slug": "flotufolastat-f-18",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For prostate cancer PET imaging of suspected metastases or recurrence, the adult Posluma activity is 296 MBq (8 mCi).",
+      "Give as an intravenous bolus. The maximum recommended undiluted volume is 5 mL."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed POSLUMA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=907ac4a4-a088-4826-ab50-cfc31985c9d4"
+      }
+    ]
+  },
+  {
+    "slug": "follistatin-315",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The registered study uses gene therapy, not injections of follistatin protein."
+    ],
+    "sources": [
+      {
+        "label": "ClinicalTrials.gov, follistatin gene therapy",
+        "url": "https://clinicaltrials.gov/study/NCT07443826"
+      }
+    ]
+  },
+  {
+    "slug": "foxo4-dri",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Researchers studied senescent cells and mice."
+    ],
+    "sources": [
+      {
+        "label": "Baar, senescent cell research",
+        "url": "https://www.lif.kyoto-u.ac.jp/uploads-images/sites/2/2018/01/180205Marjolein-Baar.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "gadopiclenol",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For contrast MRI of the central nervous system or body, the adult Elucirem dose is 0.05 mmol/kg actual body weight.",
+      "Inject at approximately 2 mL per second. Imaging may begin immediately afterward.",
+      "Elucirem is not approved for injection into the spinal canal."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: ELUCIREM (gadopiclenol) injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ca582f31-1042-487f-82e4-533f1b541902"
+      }
+    ]
+  },
+  {
+    "slug": "gallium-68-psma-11",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For prostate cancer PET imaging, the recommended adult activity of radiolabeled Locametz is 111 to 259 MBq.",
+      "Use within 6 hours after adding gallium-68 chloride."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LOCAMETZ",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8683b06e-4901-4526-89ad-23a8fe2d1331"
+      }
+    ]
+  },
+  {
+    "slug": "ghk-basic",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "No manufacturer use level was verified for the uncomplexed peptide."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "glatiramer-acetate",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "For adults with relapsing multiple sclerosis, the daily Copaxone formulation delivers 20 mg once daily.",
+      "This formulation is for subcutaneous injection only, never intravenous use."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed COPAXONE",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa88f583-4f5f-433b-80b4-1f4c9fb28357"
+      }
+    ]
+  },
+  {
+    "slug": "glucagon",
+    "basis": "label",
+    "route": "Subcutaneous or intramuscular injection",
+    "lines": [
+      "Severe hypoglycemia in adults: Glucagon for Injection starting dose is 1 mg (1 mL).",
+      "If there is no response after 15 minutes, an additional 1 mg dose may be administered.",
+      "Intravenous administration is only under medical supervision."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed:Glucagon for Injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8cc40354-b5ac-45b6-a211-93b44444f2a3&type=display"
+      }
+    ]
+  },
+  {
+    "slug": "gonadorelin",
+    "basis": "study",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "A diagnostic study evaluated gonadorelin stimulation in delayed puberty.",
+      "Participants received a single 100 μg injection of gonadorelin acetate."
+    ],
+    "sources": [
+      {
+        "label": "Gonadorelin stimulation study, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725567/"
+      }
+    ]
+  },
+  {
+    "slug": "goserelin",
+    "basis": "label",
+    "route": "Subcutaneous implant",
+    "lines": [
+      "For endometriosis in adults, administer a 3.6 mg Zoladex implant every 28 days.",
+      "Treatment lasts 6 months. The label does not recommend retreatment because safety data are lacking."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed ZOLADEX (goserelin implant)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3"
+      }
+    ]
+  },
+  {
+    "slug": "growth-hormone-releasing-hormone",
+    "basis": "study",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "A study tested growth hormone-releasing hormone (GHRH 1-29) in healthy older men.",
+      "Participants injected 2 mg each night for 6 weeks."
+    ],
+    "sources": [
+      {
+        "label": "Vittone et al., Metabolism",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9005976/"
+      }
+    ]
+  },
+  {
+    "slug": "hexarelin",
+    "basis": "study",
+    "route": "Intravenous injection",
+    "lines": [
+      "Healthy male volunteers received single intravenous injections of hexarelin or placebo.",
+      "The doses studied were 0.5, 1 and 2 micrograms/kg."
+    ],
+    "sources": [
+      {
+        "label": "Eur J Clin Pharmacol: hexarelin",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7957536/"
+      }
+    ]
+  },
+  {
+    "slug": "humanin",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Human findings concern circulating humanin levels; intervention results are from animal studies."
+    ],
+    "sources": [
+      {
+        "label": "World J Diabetes: Humanin review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8984571/"
+      }
+    ]
+  },
+  {
+    "slug": "hydramp-peptides",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Researchers generated and tested antimicrobial peptide candidates in the laboratory."
+    ],
+    "sources": [
+      {
+        "label": "HydrAMP, Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-023-36994-z"
+      }
+    ]
+  },
+  {
+    "slug": "icatibant",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Adults with acute hereditary angioedema attacks: FIRAZYR (icatibant) treatment.",
+      "Starting dose: 30 mg injected subcutaneously in the abdominal area.",
+      "Additional 30 mg doses may be administered at intervals of at least 6 hours for inadequate response or recurring symptoms.",
+      "Label limit: no more than 3 doses in any 24 hour period."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed FIRAZYR label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540"
+      }
+    ]
+  },
+  {
+    "slug": "insulin-analogues",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For insulin-naive adults with type 2 diabetes, Lantus (insulin glargine) starts at 0.2 units/kg or up to 10 units once daily.",
+      "Adjust according to glucose monitoring and individual needs. This schedule applies only to Lantus.",
+      "Do not dilute or mix with other insulin or solutions."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LANTUS",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a"
+      }
+    ]
+  },
+  {
+    "slug": "jbsnf-000088",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited research tested the compound in mice."
+    ],
+    "sources": [
+      {
+        "label": "Preclinical study, Scientific Reports",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5826917/pdf/41598_2018_Article_22081.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "keratin-peptides",
+    "basis": "cosmetic",
+    "route": "Topical hair care",
+    "lines": [
+      "BASF recommends 2.5–10.0% Nutrilan Keratin LM in hair-care formulations.",
+      "This is the commercial ingredient concentration in the product applied to hair."
+    ],
+    "sources": [
+      {
+        "label": "BASF Nutrilan® Keratin LM",
+        "url": "https://promo.basf.com/campaign/Projetos/CaringForYou/Documentos/Geral/Nutrilan%C2%AE%20Keratin%20LM.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "lanreotide",
+    "basis": "label",
+    "route": "Deep subcutaneous injection",
+    "lines": [
+      "For adults with gastroenteropancreatic neuroendocrine tumors, Somatuline Depot is given at 120 mg every 4 weeks.",
+      "A healthcare professional must give the deep subcutaneous injection."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed SOMATULINE DEPOT",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e4a41fd-a753-4362-87ee-8cc56ed3660d"
+      }
+    ]
+  },
+  {
+    "slug": "larazotide-acetate",
+    "basis": "trial",
+    "route": "Oral",
+    "lines": [
+      "Adults with celiac disease and persistent symptoms despite a gluten-free diet received larazotide acetate for 12 weeks.",
+      "The trial tested 0.5, 1 or 2 mg three times daily, 15 minutes before meals."
+    ],
+    "sources": [
+      {
+        "label": "Larazotide trial, Gastroenterology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4446229/"
+      }
+    ]
+  },
+  {
+    "slug": "lecanemab",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For early symptomatic Alzheimer’s disease, intravenous Leqembi starts at 10 mg/kg every 2 weeks.",
+      "After 18 months, treatment may continue unchanged or switch to 10 mg/kg every 4 weeks.",
+      "Each intravenous infusion lasts approximately one hour."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LEQEMBI (lecanemab-irmb)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975"
+      }
+    ]
+  },
+  {
+    "slug": "leuprolide-acetate",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For adults with advanced prostate cancer, ELIGARD is a subcutaneous leuprolide acetate extended-release injection.",
+      "The 7.5 mg formulation is given every month; the label states ELIGARD must be administered by a healthcare provider.",
+      "After mixing, administer within 30 minutes or discard the product."
+    ],
+    "sources": [
+      {
+        "label": "ELIGARD (DailyMed)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b7b679a9-6823-4ef8-8d31-3ab5058ffcfc"
+      }
+    ]
+  },
+  {
+    "slug": "linaclotide",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "Adult chronic idiopathic constipation (CIC): LINZESS capsules are recommended at 145 mcg once daily.",
+      "An alternative is 72 mcg once daily based on individual presentation or tolerability; no titration schedule is specified.",
+      "Take on an empty stomach at least 30 minutes before a meal."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LINZESS (linaclotide) label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09beda19-56d6-4a56-afdc-9a77b70b2ef3"
+      }
+    ]
+  },
+  {
+    "slug": "liraglutide",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For adult weight management with obesity, SAXENDA is supplied as a 6 mg/mL prefilled pen injection.",
+      "Start at 0.6 mg daily for one week, increasing weekly through 1.2 mg, 1.8 mg, and 2.4 mg to 3 mg.",
+      "Maintenance is 3 mg subcutaneously once daily; discontinue if adults cannot tolerate 3 mg.",
+      "Discontinue at 16 weeks if body weight has not fallen at least 4% from baseline."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed SAXENDA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3946d389-0926-4f77-a708-0acb8153b143"
+      }
+    ]
+  },
+  {
+    "slug": "livagen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A study examined chromatin in lymphocytes from older adults, not a clinical dosing regimen."
+    ],
+    "sources": [
+      {
+        "label": "Lymphocyte chromatin study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15085253/"
+      }
+    ]
+  },
+  {
+    "slug": "ltx-109",
+    "basis": "trial",
+    "route": "Intranasal application",
+    "lines": [
+      "A trial tested nasal treatment in carriers of Staphylococcus aureus.",
+      "Participants received 1%, 2% or 5% LTX-109 three times daily for 3 days."
+    ],
+    "sources": [
+      {
+        "label": "LTX-109 nasal decolonization trial, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291342/"
+      }
+    ]
+  },
+  {
+    "slug": "lutathera",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "Adult patients with somatostatin receptor-positive gastroenteropancreatic neuroendocrine tumors (GEP-NETs), including foregut, midgut, and hindgut tumors.",
+      "LUTATHERA (lutetium Lu 177 dotatate) is administered at 7.4 GBq (200 mCi) every 8 weeks (± 1 week) for 4 doses.",
+      "After treatment, continue long-acting octreotide 30 mg intramuscularly every 4 weeks until disease progression or for 18 months following treatment initiation.",
+      "Do not administer LUTATHERA as an intravenous bolus."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: LUTATHERA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55"
+      }
+    ]
+  },
+  {
+    "slug": "maridebart-cafraglutide",
+    "basis": "trial",
+    "route": "Subcutaneous",
+    "lines": [
+      "Participants with obesity, including a cohort with type 2 diabetes, were studied in a phase 2 trial.",
+      "Maridebart cafraglutide was given at 140, 280, or 420 mg every 4 weeks without dose escalation.",
+      "Other obesity-cohort regimens were 420 mg every 8 weeks without escalation, or every 4 weeks with 4-week or 12-week dose escalation."
+    ],
+    "sources": [
+      {
+        "label": "PubMed – Once-Monthly Maridebart Cafraglutide",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40549887/"
+      }
+    ]
+  },
+  {
+    "slug": "matrixyl",
+    "basis": "cosmetic",
+    "route": "Topical cream",
+    "lines": [
+      "Sederma recommends 3% Matrixyl 3000 blend in the finished formula.",
+      "The manufacturer tested a cream on the face and forearm for 2 months."
+    ],
+    "sources": [
+      {
+        "label": "Sederma Matrixyl 3000 technical dossier",
+        "url": "https://cdn.shopify.com/s/files/1/0696/1253/6098/files/SEDERMA_DT_MATRIXYL3000_EN1.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "melanostatin-dm",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "mgf-mechano-growth-factor",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited study tested the peptide in mice after myocardial infarction, not in humans."
+    ],
+    "sources": [
+      {
+        "label": "Int J Cardiovasc Res: MGF E-domain peptide",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4297642/"
+      }
+    ]
+  },
+  {
+    "slug": "mifamurtide",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For young adults with high-grade resectable non-metastatic osteosarcoma after complete resection, MEPACT is used with postoperative multi-agent chemotherapy.",
+      "The recommended mifamurtide dose is 2 mg/m² body surface area.",
+      "Administer twice weekly at least 3 days apart for 12 weeks, then once weekly for an additional 24 weeks.",
+      "The course is 48 infusions in 36 weeks; infuse over 1 hour and do not administer as a bolus."
+    ],
+    "sources": [
+      {
+        "label": "EMA MEPACT SmPC",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/mepact-epar-product-information_en.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "mk-677",
+    "basis": "trial",
+    "route": "Oral",
+    "lines": [
+      "Healthy older adults were enrolled in a randomized trial.",
+      "The trial compared oral MK-677, 25 mg once daily, with placebo."
+    ],
+    "sources": [
+      {
+        "label": "Ann Intern Med: MK-677",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18981485/"
+      }
+    ]
+  },
+  {
+    "slug": "motixafortide",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For stem cell collection in adults with multiple myeloma, Aphexda is used with filgrastim.",
+      "Give 1.25 mg/kg actual body weight 10 to 14 hours before the first apheresis.",
+      "If needed, give a second dose 10 to 14 hours before the third apheresis. Limit each injection to 2 mL."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed APHEXDA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=065b582d-e5e5-eeec-e063-6394a90a5990"
+      }
+    ]
+  },
+  {
+    "slug": "n-acetyl-epithalon-amidate",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "n-acetyl-selank-amidate",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "n-acetyl-semax-amidate",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "nesiritide",
+    "basis": "label",
+    "route": "Intravenous",
+    "lines": [
+      "For NATRECOR (nesiritide), the labeled indication is acutely decompensated heart failure with dyspnea at rest or minimal activity.",
+      "The labeled starting regimen is an intravenous 2 mcg/kg bolus over approximately 60 seconds, followed immediately by a continuous 0.01 mcg/kg/min infusion.",
+      "The label says not to initiate above the recommended dose and not to exceed 0.03 mcg/kg/min."
+    ],
+    "sources": [
+      {
+        "label": "FDA label, NATRECOR (nesiritide)",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/020920s036lbl.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "nonapeptide-1",
+    "basis": "cosmetic",
+    "route": "Topical skin care",
+    "lines": [
+      "Lucas Meyer recommends 4–8% Melanostatine 5 in formulations for uneven skin tone.",
+      "The percentage refers to the nonapeptide-containing blend, not pure peptide. The brochure includes a hand cream."
+    ],
+    "sources": [
+      {
+        "label": "Lucas Meyer Cosmetics, Melanostatine 5 brochure",
+        "url": "https://hanedanltd.weebly.com/uploads/5/5/9/3/55931791/406.melanostatine_-_brochure_-_web.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "octreotide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "For acromegaly, Sandostatin Injection (octreotide acetate) starts at 50 mcg subcutaneously three times daily.",
+      "Dose is adjusted based on GH or IGF-1 levels; the most common dosage is 100 mcg three times daily.",
+      "Doses greater than 300 mcg/day seldom result in additional biochemical benefit."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: Sandostatin Injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39"
+      }
+    ]
+  },
+  {
+    "slug": "odevixibat",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "PFIC-associated pruritus: BYLVAY is indicated for patients 3 months of age and older.",
+      "For capsules (patients weighing 19.5 kilograms or above), the starting dosage is 40 mcg/kg once daily in the morning with a meal.",
+      "If pruritus does not improve after 3 months, increase in 40 mcg/kg increments up to 120 mcg/kg once daily; maximum 6 mg/day.",
+      "Administer in the morning with a meal; do not crush or chew capsules."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed BYLVAY (odevixibat) label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0935cd31-3251-4a0a-ac23-25ca4be12be9"
+      }
+    ]
+  },
+  {
+    "slug": "oral-amycretin",
+    "basis": "trial",
+    "route": "Oral",
+    "lines": [
+      "Adults with overweight or obesity received oral amycretin in a phase 1 trial.",
+      "Single doses were 1 mg, 3 mg, 6 mg, 12 mg, 18 mg (12 + 6 mg), or 25 mg.",
+      "Daily regimens included 3 mg, 6 mg, or 12 mg.",
+      "Dose-escalation regimens reached 50 mg daily, 2 × 50 mg daily, or 2 × 25 mg daily."
+    ],
+    "sources": [
+      {
+        "label": "PubMed – oral amycretin phase 1 trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40550229/"
+      }
+    ]
+  },
+  {
+    "slug": "orexin-a",
+    "basis": "study",
+    "route": "Intranasal",
+    "lines": [
+      "A study in people with narcolepsy and cataplexy tested intranasal orexin-A.",
+      "Participants received 435 nmol or sterile water in the morning."
+    ],
+    "sources": [
+      {
+        "label": "Behavioral Brain Research: intranasal orexin-A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24406723/"
+      }
+    ]
+  },
+  {
+    "slug": "orforglipron",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "For weight management in adults with obesity or eligible overweight, Foundayo starts at 0.8 mg once daily.",
+      "Increase to 2.5 mg and then 5.5 mg, allowing at least 30 days at each dose before increasing.",
+      "Depending on response and tolerability, subsequent daily doses are 9 mg, 14.5 mg and a maximum of 17.2 mg.",
+      "Take no more than one tablet per day."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed, Foundayo",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62&type=display"
+      }
+    ]
+  },
+  {
+    "slug": "os-01",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The manufacturer describes application but does not specify an absolute peptide concentration."
+    ],
+    "sources": [
+      {
+        "label": "OneSkin product application guide",
+        "url": "https://www.oneskin.co/blogs/reference-lab/how-to-incorporate-os-01-topical-supplements-in-your-routine/"
+      }
+    ]
+  },
+  {
+    "slug": "ovagen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "oxytocin",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "Indication: labor induction when medically indicated, including maternal diabetes or preeclampsia at or near term.",
+      "Pitocin (oxytocin injection) is administered by intravenous infusion; the initial dose is 0.5–1 mU/min.",
+      "Increase by 1–2 mU/min at 30–60 minute intervals until the desired contraction pattern is established.",
+      "After desired contraction frequency and 5–6 cm dilation, the dose may be reduced by similar increments.",
+      "Intravenous infusion is the only acceptable parenteral method for labor induction or stimulation."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed PITOCIN (oxytocin injection)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=969d5b35-0add-4c23-9605-6a5b6ab65c95"
+      }
+    ]
+  },
+  {
+    "slug": "p21-peptide",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited research examined rats and mice."
+    ],
+    "sources": [
+      {
+        "label": "Animal study, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6877482/"
+      }
+    ]
+  },
+  {
+    "slug": "pal-ahk",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "pal-ghk",
+    "basis": "cosmetic",
+    "route": "Topical cream",
+    "lines": [
+      "For skin creams, Sederma recommends 3% Matrixyl 3000, a blend containing Pal-GHK.",
+      "The manufacturer tested the cream on the face and forearm. This percentage is not for isolated Pal-GHK."
+    ],
+    "sources": [
+      {
+        "label": "Sederma Matrixyl 3000 technical dossier",
+        "url": "https://cdn.shopify.com/s/files/1/0696/1253/6098/files/SEDERMA_DT_MATRIXYL3000_EN1.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "palmitoyl-dipeptide-6",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "palmitoyl-pentapeptide-4",
+    "basis": "study",
+    "route": "Topical moisturizer",
+    "lines": [
+      "A split-face study tested a facial moisturizer containing 3 ppm palmitoyl pentapeptide in women with photoaged skin.",
+      "Participants used the moisturizer for 12 weeks. This is a study concentration, not a general formulation recommendation."
+    ],
+    "sources": [
+      {
+        "label": "Int J Cosmet Sci",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18492182/"
+      }
+    ]
+  },
+  {
+    "slug": "pancragen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited paper discusses research on pancreatic cell differentiation."
+    ],
+    "sources": [
+      {
+        "label": "Pancreatic differentiation research, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331343/"
+      }
+    ]
+  },
+  {
+    "slug": "pasireotide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Cushing's disease in adults when pituitary surgery is not an option or has not been curative.",
+      "SIGNIFOR injection starts at 0.6 mg or 0.9 mg subcutaneously twice a day.",
+      "Labeled dosage range is 0.3 mg to 0.9 mg twice a day; titrate based on response and tolerability.",
+      "For Child-Pugh B hepatic impairment, maximum dosage is 0.6 mg twice a day."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed SIGNIFOR (pasireotide) injection",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a09a25fc-a5a3-0c82-e053-2995a90a5d74"
+      }
+    ]
+  },
+  {
+    "slug": "pe-22-28",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The relevant source reports cell testing and antidepressant behavioral tests in mice."
+    ],
+    "sources": [
+      {
+        "label": "Front Pharmacol: PE 22-28",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5601071/"
+      }
+    ]
+  },
+  {
+    "slug": "peg-mgf",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "pegulicianine",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "During breast cancer lumpectomy, Lumisight helps detect cancerous tissue.",
+      "Give a single dose of 1 mg/kg actual body weight over 3 minutes, 2 to 6 hours before imaging."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LUMISIGHT",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7160e774-663a-43e4-ba4a-06cc57830e66"
+      }
+    ]
+  },
+  {
+    "slug": "pemvidutide",
+    "basis": "trial",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "A trial in people with metabolic dysfunction-associated steatotic liver disease measured changes in liver fat.",
+      "Participants received 1.2 mg, 1.8 mg or 2.4 mg of pemvidutide once weekly for 12 weeks."
+    ],
+    "sources": [
+      {
+        "label": "Pemvidutide liver fat trial, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39002641/"
+      }
+    ]
+  },
+  {
+    "slug": "pentapeptide-18",
+    "basis": "cosmetic",
+    "route": "Topical cream",
+    "lines": [
+      "Lipotec recommends 3–10% Leuphasyl Solution in the finished formula.",
+      "In a manufacturer study, volunteers applied cream containing 5% solution around the eyes twice daily for 28 days."
+    ],
+    "sources": [
+      {
+        "label": "Lipotec Leuphasyl technical paper",
+        "url": "https://alfaspa.ua/pdf/Peptide-Clinicals/Leuphasyl%20technical%20paper.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "plecanatide",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "For chronic idiopathic constipation in adults, Trulance is taken at 3 mg once daily, with or without food.",
+      "Do not take two doses at the same time."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed TRULANCE (plecanatide)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1766455-79a2-409f-9325-0e3d6743acc7"
+      }
+    ]
+  },
+  {
+    "slug": "pluvicto",
+    "basis": "label",
+    "route": "Intravenous",
+    "lines": [
+      "For PSMA-positive metastatic hormone-sensitive prostate cancer, Pluvicto is combined with androgen receptor pathway inhibitor therapy.",
+      "The activity is 7.4 GBq (200 mCi) every 6 weeks.",
+      "Treatment ends after 6 doses or sooner for disease progression or unacceptable toxicity."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed PLUVICTO",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a"
+      }
+    ]
+  },
+  {
+    "slug": "pnc-27-28",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The cited paper describes peptide effects on cancer cells."
+    ],
+    "sources": [
+      {
+        "label": "PNC peptide research, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11201261/"
+      }
+    ]
+  },
+  {
+    "slug": "pramlintide",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For adults with type 2 diabetes inadequately controlled on mealtime insulin, Symlin starts at 60 mcg before each major meal.",
+      "At initiation, reduce mealtime insulin by 50% and monitor blood glucose frequently. Inject the drugs separately.",
+      "After at least 3 days without significant nausea, increase to 120 mcg immediately before each major meal.",
+      "If significant nausea persists, reduce to 60 mcg."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: SYMLINPEN (pramlintide acetate injection)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4aea30ff-eb0d-45c1-b114-3127966328ff"
+      }
+    ]
+  },
+  {
+    "slug": "prostamax-kedp",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A study examined chromatin in lymphocytes from older adults, not a clinical dosing regimen."
+    ],
+    "sources": [
+      {
+        "label": "Lymphocyte chromatin study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15085253/"
+      }
+    ]
+  },
+  {
+    "slug": "protirelin-trh",
+    "basis": "study",
+    "route": "Intravenous injection",
+    "lines": [
+      "A diagnostic study compared hormone responses in people with primary degenerative dementia and older controls.",
+      "Researchers injected 500 micrograms of protirelin and measured thyroid-stimulating hormone and prolactin for 90 minutes."
+    ],
+    "sources": [
+      {
+        "label": "TRH stimulation study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2116189/"
+      }
+    ]
+  },
+  {
+    "slug": "ptd-dbm",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "Published work reports PTD-DBM in mouse and cell experiments, not human treatment."
+    ],
+    "sources": [
+      {
+        "label": "Cells: PTD-DBM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36831222/"
+      }
+    ]
+  },
+  {
+    "slug": "rezafungin",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For adults with candidemia or invasive candidiasis and limited or no alternatives, Rezzayo starts with a 400 mg loading dose.",
+      "Maintenance is 200 mg once weekly. Safety beyond 4 weekly doses has not been established."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: REZZAYO",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=90073508-6dca-4d27-aa5a-ed837737c35b"
+      }
+    ]
+  },
+  {
+    "slug": "rigin",
+    "basis": "cosmetic",
+    "route": "Topical cream",
+    "lines": [
+      "Sederma recommends 3% Matrixyl 3000, a blend containing palmitoyl tetrapeptide-7, for skin-care formulas.",
+      "The manufacturer tested cream on the face and forearm. This percentage is not for standalone Rigin."
+    ],
+    "sources": [
+      {
+        "label": "Sederma Matrixyl 3000 technical dossier",
+        "url": "https://cdn.shopify.com/s/files/1/0696/1253/6098/files/SEDERMA_DT_MATRIXYL3000_EN1.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "romidepsin",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "For cutaneous T-cell lymphoma after prior systemic therapy, Istodax is given at 14 mg/m² over 4 hours.",
+      "Infusions fall on days 1, 8 and 15 of each 28-day cycle.",
+      "Repeat only while treatment remains beneficial and tolerated."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed ISTODAX",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03b39d40-90fe-11df-9de6-0002a5d5c51b"
+      }
+    ]
+  },
+  {
+    "slug": "rusfertide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "For erythrocytosis in adults with polycythemia vera, Mimrylo starts at 19 mg once weekly.",
+      "Adjust to keep hematocrit below 45%, allowing at least 2 weeks between increases. Maximum: 108 mg weekly.",
+      "Weekly amounts above 54 mg require two injections. Above 82 mg, injections fall on day 1 and day 4 or 5."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed, Mimrylo",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+      }
+    ]
+  },
+  {
+    "slug": "sco-094",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The sponsor describes a human diabetes trial without specifying the dose amount."
+    ],
+    "sources": [
+      {
+        "label": "SCOHIA Pharma development update",
+        "url": "https://www.scohia.com/eng/sys/pipeline/sco-094/"
+      }
+    ]
+  },
+  {
+    "slug": "setmelanotide",
+    "basis": "label",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Adults with Bardet-Biedl syndrome (BBS): IMCIVREE (setmelanotide) injection.",
+      "Starting dosage is 2 mg once daily for 2 weeks; if tolerated, increase to 3 mg once daily.",
+      "Maintenance dosage is 3 mg once daily; administer at the beginning of the day, without regard to meals."
+    ],
+    "sources": [
+      {
+        "label": "FDA DailyMed, IMCIVREE",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9"
+      }
+    ]
+  },
+  {
+    "slug": "syn-coll",
+    "basis": "cosmetic",
+    "route": "Topical skin care",
+    "lines": [
+      "DSM recommends 1–3% SYN-COLL in skin-care preparations.",
+      "The percentage applies to the commercial ingredient in the finished topical product, not pure peptide."
+    ],
+    "sources": [
+      {
+        "label": "DSM SYN-COLL product data sheet",
+        "url": "https://www.dsm.com/content/dam/protected/personal-care/en_US/peptides/peptides_distributor/syn-coll_formulation_guidelines_2023_09.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "tb-500-fragment-17-23",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "teduglutide",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "GATTEX (teduglutide) for injection is indicated for adults with short bowel syndrome who are dependent on parenteral support.",
+      "The recommended dosage is 0.05 mg/kg once daily by subcutaneous injection.",
+      "GATTEX is for subcutaneous injection only, not intravenous or intramuscular administration."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed GATTEX (teduglutide)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=66b69c1e-b25c-44d3-b5ff-1c1de9a516fa"
+      }
+    ]
+  },
+  {
+    "slug": "teriparatide",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For postmenopausal women with osteoporosis at high fracture risk: FORTEO (teriparatide) is given at 20 mcg per dose once daily.",
+      "The label specifies administration into the thigh or abdominal region.",
+      "Use beyond 2 years during a patient's lifetime should only be considered if high fracture risk remains or returns."
+    ],
+    "sources": [
+      {
+        "label": "FDA DailyMed Forteo",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=aae667c5-381f-4f92-93df-2ed6158d07b0"
+      }
+    ]
+  },
+  {
+    "slug": "terlipressin",
+    "basis": "label",
+    "route": "Intravenous injection",
+    "lines": [
+      "For adults with hepatorenal syndrome and rapidly declining kidney function, Terlivaz starts at 0.85 mg every 6 hours.",
+      "Give each dose over 2 minutes. Reassess serum creatinine on day 4.",
+      "Continue unchanged if it fell at least 30%. For a smaller decrease, the dose may rise to 1.7 mg every 6 hours.",
+      "Stop if creatinine is at or above baseline. Maximum treatment duration is 14 days."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed TERLIVAZ",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354"
+      }
+    ]
+  },
+  {
+    "slug": "testagen",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A review discusses the peptide but does not establish a human regimen."
+    ],
+    "sources": [
+      {
+        "label": "Peptide review, PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8619776/"
+      }
+    ]
+  },
+  {
+    "slug": "thymalin",
+    "basis": "trial",
+    "route": "Intramuscular",
+    "lines": [
+      "Patients with severe COVID-19 were enrolled in a randomized, single-blind controlled clinical trial.",
+      "The Thymalin group received 10 mg/2 mL 0.9% NaCl intramuscularly daily for 10 days."
+    ],
+    "sources": [
+      {
+        "label": "Advances in Gerontology: Thymalin",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8654498/"
+      }
+    ]
+  },
+  {
+    "slug": "thymulin",
+    "basis": "study",
+    "route": "Topical scalp spray",
+    "lines": [
+      "An observational study tested a 0.0005% zinc-thymulin spray for androgenetic alopecia.",
+      "Participants applied 1–2 mL to the scalp twice daily."
+    ],
+    "sources": [
+      {
+        "label": "Vickers, Hair Therapy & Transplantation",
+        "url": "https://www.longdom.org/articles/487927/an-analysis-of-the-safety-and-efficacy-of-topical-zinc-thymulin-to-treat-androgenetic-alopecia"
+      }
+    ]
+  },
+  {
+    "slug": "tp508",
+    "basis": "trial",
+    "route": "Topical wound application",
+    "lines": [
+      "A trial tested Chrysalin for diabetic foot ulcers alongside standard care and pressure relief.",
+      "Researchers applied 1 or 10 μg in saline to the ulcers twice weekly."
+    ],
+    "sources": [
+      {
+        "label": "Chrysalin trial, Wound Repair and Regeneration",
+        "url": "https://efsa.onlinelibrary.wiley.com/doi/abs/10.1111/j.1524-475X.2006.00181.x"
+      }
+    ]
+  },
+  {
+    "slug": "tripeptide-29",
+    "basis": "cosmetic",
+    "route": "Topical formulation",
+    "lines": [
+      "Active Concepts recommends 0.1–1.0% AC Collagen Prepeptide PF for topical aqueous products or emulsions.",
+      "The manufacturer specifies adding the ingredient to the water phase."
+    ],
+    "sources": [
+      {
+        "label": "Active Concepts AC Collagen Prepeptide PF",
+        "url": "https://activeconceptsllc.com/wp-content/uploads/2022/10/20452PF-ACCollagenPrepeptidePF-FormulationGuidelines-v3.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "triptorelin",
+    "basis": "label",
+    "route": "Intramuscular",
+    "lines": [
+      "For advanced prostate cancer, TRELSTAR 3.75 mg injectable suspension is administered as one injection every 4 weeks.",
+      "After reconstitution, administer the suspension within 2 minutes."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed TRELSTAR",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b1b84d62-a369-a4b7-5c41-dd1f553a18f3"
+      }
+    ]
+  },
+  {
+    "slug": "trofinetide",
+    "basis": "label",
+    "route": "Oral or gastric tube",
+    "lines": [
+      "For Rett syndrome, adults take Daybue twice daily, morning and evening. Each dose depends on body weight.",
+      "9 to under 12 kg: 5,000 mg. 12 to under 20 kg: 6,000 mg.",
+      "20 to under 35 kg: 8,000 mg. 35 to under 50 kg: 10,000 mg.",
+      "At 50 kg or more, the dose is 12,000 mg. For gastrojejunal tubes, use only the gastric port."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed: DAYBUE (trofinetide) oral solution",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=67e6f2d9-21f6-466f-9def-826c6a4b8257"
+      }
+    ]
+  },
+  {
+    "slug": "tyroserleutide",
+    "basis": "trial",
+    "route": "Continuous intravenous infusion",
+    "lines": [
+      "Patients with advanced hepatocellular carcinoma received tyroserleutide by continuous infusion.",
+      "Daily doses were 6, 12, 18, or 24 mg/day for 5 days."
+    ],
+    "sources": [
+      {
+        "label": "Med Oncol: tyroserleutide",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21987077/"
+      }
+    ]
+  },
+  {
+    "slug": "vasopressin",
+    "basis": "label",
+    "route": "Intravenous infusion",
+    "lines": [
+      "Adult septic shock: Vasostrict (vasopressin injection) is indicated for adults with vasodilatory shock remaining hypotensive despite fluids and catecholamines.",
+      "Starting dose is 0.01 units/minute; titrate up by 0.005 units/minute at 10- to 15-minute intervals until target blood pressure.",
+      "After target blood pressure is maintained for 8 hours without catecholamines, taper by 0.005 units/minute every hour as tolerated.",
+      "Limited data for septic-shock doses above 0.07 units/minute."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed VASOSTRICT (vasopressin injection)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97e5c3e-ca28-4ffa-80af-6c5bdbadaf10"
+      }
+    ]
+  },
+  {
+    "slug": "vesilute",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A review discusses the EDR sequence but does not establish dosing for this preparation."
+    ],
+    "sources": [
+      {
+        "label": "Short peptide review, PMC",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33396470/"
+      }
+    ]
+  },
+  {
+    "slug": "vesugen-ked",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The published study examined endothelial cells in culture."
+    ],
+    "sources": [
+      {
+        "label": "Endothelial cell study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28539025/"
+      }
+    ]
+  },
+  {
+    "slug": "vialox-pentapeptide-3v",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound."
+    ],
+    "sources": []
+  },
+  {
+    "slug": "vilon",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "A study examined chromatin in lymphocytes from older adults, not a clinical dosing regimen."
+    ],
+    "sources": [
+      {
+        "label": "Lymphocyte chromatin study, PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15085253/"
+      }
+    ]
+  },
+  {
+    "slug": "vip",
+    "basis": "trial",
+    "route": "Intravenous infusion",
+    "lines": [
+      "The TESICO trial tested aviptadil in adults hospitalized with acute respiratory failure from COVID-19.",
+      "Each daily infusion lasted 12 hours for 3 days.",
+      "Doses were 600 pmol/kg on day 1, 1200 pmol/kg on day 2 and 1800 pmol/kg on day 3."
+    ],
+    "sources": [
+      {
+        "label": "PubMed / Lancet Respiratory Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37348524/"
+      }
+    ]
+  },
+  {
+    "slug": "vk-2735",
+    "basis": "trial",
+    "route": "Subcutaneous injection",
+    "lines": [
+      "Weight management in adults with obesity or overweight and at least one weight-related comorbidity, without diabetes.",
+      "Participants received weekly subcutaneous VK2735 for 13 weeks, with doses ranging from 2.5 mg to 15 mg."
+    ],
+    "sources": [
+      {
+        "label": "Obesity (VK2735 VENTURE)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41508550/"
+      }
+    ]
+  },
+  {
+    "slug": "voclosporin",
+    "basis": "label",
+    "route": "Oral",
+    "lines": [
+      "For active lupus nephritis in adults, Lupkynis is used with mycophenolate mofetil and corticosteroids.",
+      "Start at 23.7 mg twice daily on an empty stomach. Aim for 12 hours between doses, with at least 8 hours.",
+      "Kidney function determines whether the dose must be reduced or treatment stopped."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed LUPKYNIS (voclosporin)",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f489295-1156-52c7-5fd0-5c4c52f9b813"
+      }
+    ]
+  },
+  {
+    "slug": "yorvipath",
+    "basis": "label",
+    "route": "Subcutaneous",
+    "lines": [
+      "For adult hypoparathyroidism, Yorvipath starts at 18 mcg once daily.",
+      "Adjust by 3 mcg according to serum calcium. Allow at least 7 days between increases and 3 days between decreases.",
+      "Maintenance is individualized. The maximum is 30 mcg once daily in one injection."
+    ],
+    "sources": [
+      {
+        "label": "DailyMed YORVIPATH",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a1fa23fd-c434-443e-9a17-5750578c8602"
+      }
+    ]
+  },
+  {
+    "slug": "zp6590",
+    "basis": "none",
+    "route": "",
+    "lines": [
+      "No published human dosing was found for this compound.",
+      "The sponsor reports preclinical obesity studies and describes a first human trial as the next step."
+    ],
+    "sources": [
+      {
+        "label": "Zealand Pharma development update",
+        "url": "https://www.zealandpharma.com/pipeline/zp6590/"
+      }
+    ]
+  }
+]
