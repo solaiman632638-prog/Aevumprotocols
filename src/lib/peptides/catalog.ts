@@ -70,7 +70,7 @@ export const compounds: CompoundModel[] = [
 
   // Healing and recovery
   m({ slug: "bpc-157", name: "BPC-157", unit: "mcg", frequency: "daily", range: [250, 500], max: 500, cycleDays: 56, titration: { steps: [250, 500], weeksPerStep: 2 }, evidence: "community", classes: ["healing", "growth-signal"], route: "subcutaneous" }),
-  m({ slug: "tb-500", name: "TB-500", unit: "mg", frequency: "several-weekly", range: [2, 2.5], max: 2.5, cycleDays: 84, evidence: "community", classes: ["healing", "growth-signal"], route: "subcutaneous" }),
+  m({ slug: "tb-500", name: "TB-500", unit: "mg", frequency: "several-weekly", range: [2, 2.5], max: 5, cycleDays: 84, evidence: "community", classes: ["healing", "growth-signal"], route: "subcutaneous" }),
   m({ slug: "wolverine-stack", name: "BPC-157 + TB-500 blend", unit: "mg", frequency: "daily", range: [0.5, 2], max: 2, cycleDays: 84, evidence: "community", combinationEvidence: "limited", classes: ["healing", "growth-signal"], components: { "bpc-157": 0.5, "tb-500": 0.5 }, route: "subcutaneous" }),
   m({ slug: "kpv", name: "KPV", unit: "mcg", frequency: "daily", range: [200, 500], max: 500, cycleDays: 28, evidence: "community", classes: ["healing"], route: "subcutaneous" }),
   m({ slug: "thymosin-alpha-1", name: "Thymosin Alpha-1", unit: "mg", frequency: "several-weekly", range: [1.5, 1.6], max: 1.6, evidence: "trial", classes: ["immune"], route: "subcutaneous" }),

@@ -549,7 +549,7 @@
   "name": "TB-500",
   "category": "healing-recovery",
   "route": "Subcutaneous",
-  "typical": "2–2.5 mg twice weekly, then weekly",
+  "typical": "2–2.5 mg twice weekly for 4–6 weeks, then 2–2.5 mg weekly",
   "librarySlug": "tb-500",
   "defaultVialMg": 10,
   "defaultWaterMl": 2,
@@ -566,32 +566,59 @@
    {
     "title": "Standard protocol (subcutaneous)",
     "items": [
-     "Loading: 2 mg to 2.5 mg twice weekly (spaced 3 to 4 days apart, e.g. Monday and Thursday) for 4 to 6 weeks",
-     "Maintenance: 2 mg once weekly after the loading phase"
+     "Loading: 2–2.5 mg per injection, twice weekly (3–4 days apart, e.g. Monday and Thursday), for 4–6 weeks",
+     "Maintenance: 2–2.5 mg once weekly for 4–8 weeks after loading",
+     "At a 2 mL fill on a 10 mg vial (5 mg/mL), 2 mg is a 0.4 mL draw (40 units) and 2.5 mg is 0.5 mL (50 units)"
+    ]
+   },
+   {
+    "title": "Protocols by goal",
+    "items": [
+     "Severe or acute injury: 5 mg twice weekly for 4–6 weeks, then 2.5 mg weekly; about 12 weeks in total. 5 mg is a 1 mL draw (100 units)",
+     "Standard healing: 2.5 mg twice weekly for 4 weeks, then 2 mg weekly; 10–12 weeks in total",
+     "Prevention or a lighter budget: 2.5 mg twice weekly for 4 weeks, then 2 mg every 2 weeks; 12+ weeks",
+     "Long-term joint support: 2.5 mg twice weekly for 4 weeks, then 2 mg once a month"
+    ]
+   },
+   {
+    "title": "Other ways to dose",
+    "items": [
+     "Daily low dose: 750 mcg–1 mg once a day (15–20 units at 5 mg/mL) for 12 weeks, then 4 weeks off",
+     "By body weight: loading 30–60 mcg/kg twice weekly, maintenance 30 mcg/kg weekly. For 75 kg that is about 2.25–4.5 mg loading and 2.25 mg maintenance"
+    ]
+   },
+   {
+    "title": "What to expect",
+    "items": [
+     "Weeks 1–2: less inflammation",
+     "Weeks 3–4: less pain and better range of motion",
+     "Weeks 5–8: better tissue quality",
+     "Weeks 10–12: the full effect. Give it at least 6 weeks before judging results"
     ]
    },
    {
     "title": "Where it goes",
     "items": [
-     "TB-500 works systemically, so the injection site does not need to be near the injury",
-     "Rotate sites",
-     "Often run as the partner to BPC-157 in a healing stack"
+     "TB-500 works throughout the body, so the injection does not need to be near the injury",
+     "Any fatty area works: abdomen, outer thigh or upper arm. Rotate sites",
+     "Stacking with BPC-157 (250–500 mcg twice daily, near the injury where possible) is common. Same session is fine, but use separate syringes and never mix them in one vial"
     ]
    }
   ],
   "dosing": [
-   "Loading: about 2 to 2.5 mg twice weekly for 4 to 6 weeks.",
-   "Maintenance: about 2 mg once weekly thereafter.",
-   "Long half-life, so twice-weekly dosing is fine; site does not matter since it acts systemically.",
+   "Loading: 2–2.5 mg twice weekly for 4–6 weeks (up to 5 mg twice weekly for severe injuries).",
+   "Maintenance: 2–2.5 mg weekly, or 2 mg every 2 weeks or monthly for long-term support.",
+   "Half-life is roughly 2–4 days, which is why twice-weekly dosing works.",
    "TB-500 is on the WADA prohibited list and is banned in competitive sport."
   ],
   "duration": [
-   "Load for 4 to 6 weeks, then weekly maintenance. Common overall cycle is 8 to 12 weeks on, then a break."
+   "Load for 4–6 weeks, then maintain for 4–8 weeks: about 10–12 weeks in total. The daily low-dose approach runs 12 weeks on, 4 weeks off."
   ],
   "notes": [
-   "The common partner to BPC-157 for recovery stacks.",
-   "Well tolerated by most.",
-   "Rotate injection sites."
+   "Common: redness, swelling or tenderness where you inject; brief tiredness or headache in the first 1–2 weeks. Nausea is rare.",
+   "Avoid with active cancer (a precaution from animal studies), during pregnancy or breastfeeding, with a known peptide sensitivity, or if you cannot keep injections sterile.",
+   "Not approved for human use; the evidence is from animal and veterinary research and clinical experience.",
+   "Source: The Sculptique Aesthetics (Mumbai), TB-500 dosage guide, April 2026."
   ],
   "storage": []
  },
