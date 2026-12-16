@@ -1710,6 +1710,78 @@
   "storage": []
  },
  {
+  "slug": "thymulin",
+  "name": "Thymulin",
+  "category": "healing-recovery",
+  "route": "Subcutaneous",
+  "typical": "1–2 mg once daily in the evening, in 10–20 day courses",
+  "librarySlug": "thymulin",
+  "defaultVialMg": 20,
+  "defaultWaterMl": 2,
+  "startDoseMcg": 1000,
+  "vials": [
+   20
+  ],
+  "bac": [
+   2,
+   4
+  ],
+  "important": "Thymulin is only active when bound to zinc, so zinc intake matters. It is not absorbed by mouth and is given by injection.",
+  "recon": [],
+  "sections": [
+   {
+    "title": "Standard protocol (subcutaneous)",
+    "items": [
+     "1–2 mg per dose, once a day, usually in the evening (around 6–8 PM, in line with the body's natural thymic rhythm)",
+     "Run it in courses of 10–20 days, then repeat in cycles",
+     "Often paired with a zinc supplement taken with food, at least 2 hours apart from the injection",
+     "At a 2 mL fill on a 20 mg vial (10 mg/mL), 1 mg is a 0.1 mL draw (10 units) and 2 mg is 0.2 mL (20 units)"
+    ]
+   },
+   {
+    "title": "Gentler start (intradermal)",
+    "items": [
+     "100–400 mcg, three times a week, for several weeks",
+     "Used in some research protocols as a conservative first step",
+     "These are very small volumes: a 4 mL fill (5 mg/mL) makes 100 mcg a 2-unit draw, which is easier to measure"
+    ]
+   },
+   {
+    "title": "When to adjust",
+    "items": [
+     "Consider moving up only after 2 weeks at the current dose with no side effects, and once zinc status is known to be adequate",
+     "Lab markers some people track: CD4+ and CD8+ T cell counts and inflammatory markers (IL-6, TNF-α)",
+     "Lower the dose for injection-site reactions that persist, fever or malaise beyond the first week, signs of excess inflammation, or bad headaches or sleep disruption",
+     "Signs it is working: fewer infections, better T cell counts and lower inflammatory markers on labs"
+    ]
+   },
+   {
+    "title": "Clinical trial reference (1987)",
+    "items": [
+     "Two double-blind trials in rheumatoid arthritis gave nonathymulin (synthetic zinc-thymulin) under the skin for 6 months",
+     "Doses were 1 mg or 5 mg daily for 2 weeks, then 3 times a week; or 10 mg daily. 5 mg worked best (56% improved vs 17% on placebo)",
+     "At 5 mg, one patient developed low platelets (month 3) and one developed vasculitis (month 5); injection pain was common",
+     "Source: Amor et al., Annals of the Rheumatic Diseases 1987;46:549–54 (doi.org/10.1136/ard.46.7.549)"
+    ]
+   }
+  ],
+  "dosing": [
+   "Common research dose is 1–2 mg once daily by subcutaneous injection, usually in the evening.",
+   "A lower intradermal option is 100–400 mcg three times a week.",
+   "A thymic peptide that supports T cell development and immune balance."
+  ],
+  "duration": [
+   "Courses of 10–20 days, repeated in cycles. The intradermal approach runs for several weeks."
+  ],
+  "notes": [
+   "Inject subcutaneously and rotate sites.",
+   "Avoid without medical supervision if you have an autoimmune condition, take immunosuppressants or have had an organ transplant, are pregnant or breastfeeding, or have a history of cancer, liver or kidney disease.",
+   "Stop and get medical help for a rash, swelling of the face or throat, unusual bruising or bleeding.",
+   "Topical use also exists: a 0.0005% zinc-thymulin scalp spray, 1–2 mL twice daily, was studied for hair loss."
+  ],
+  "storage": []
+ },
+ {
   "slug": "ll-37",
   "name": "LL-37",
   "category": "healing-recovery",

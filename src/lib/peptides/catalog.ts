@@ -74,6 +74,7 @@ export const compounds: CompoundModel[] = [
   m({ slug: "wolverine-stack", name: "BPC-157 + TB-500 blend", unit: "mg", frequency: "daily", range: [0.5, 2], max: 2, cycleDays: 84, evidence: "community", combinationEvidence: "limited", classes: ["healing", "growth-signal"], components: { "bpc-157": 0.5, "tb-500": 0.5 }, route: "subcutaneous" }),
   m({ slug: "kpv", name: "KPV", unit: "mcg", frequency: "daily", range: [200, 500], max: 500, cycleDays: 28, evidence: "community", classes: ["healing"], route: "subcutaneous" }),
   m({ slug: "thymosin-alpha-1", name: "Thymosin Alpha-1", unit: "mg", frequency: "several-weekly", range: [1.5, 1.6], max: 1.6, evidence: "trial", classes: ["immune"], route: "subcutaneous" }),
+  m({ slug: "thymulin", name: "Thymulin", unit: "mg", frequency: "daily", range: [1, 2], max: 2, cycleDays: 20, evidence: "community", classes: ["immune"], route: "subcutaneous" }),
   m({ slug: "ll-37", name: "LL-37", unit: "mcg", frequency: "several-weekly", range: [100, 500], max: 500, cycleDays: 14, evidence: "community", classes: ["immune"], route: "subcutaneous" }),
 
   // Growth hormone axis
