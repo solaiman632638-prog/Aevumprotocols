@@ -79,7 +79,7 @@ export function Header() {
           ))}
           <JoinLink
             className={navLink}
-            accentClassName="text-[0.85rem] font-semibold text-pine no-underline hover:text-pine-deep"
+            accentClassName="inline-flex h-9 items-center rounded-full border border-rule bg-sheet px-4 text-[0.85rem] font-medium text-ink no-underline shadow-sm transition-colors hover:border-pine hover:text-pine-deep"
           />
           <AccountLink className={navLink} />
         </nav>
