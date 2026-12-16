@@ -28,10 +28,16 @@ function Bullets({ items }: { items: string[] }) {
 }
 
 /** One answer, rendered as sections rather than a wall of text. */
-export function AnswerCards({ answer, shop = [] }: { answer: AevumAnswer; shop?: { name: string; url: string }[] }) {
-  // Only a real red flag (the server's own check) gets the red box. The model
-  // also lists warning signs on ordinary answers; those go under "Seek care if".
-  const urgent = answer.classification.type === "urgent_flag" || answer.risk.level === "urgent";
+export function AnswerCards({
+  answer,
+  shop = [],
+  urgent = false,
+}: {
+  answer: AevumAnswer;
+  shop?: { name: string; url: string }[];
+  /** Set only by the server's own red-flag check, never by the model. */
+  urgent?: boolean;
+}) {
   return (
     <div className="space-y-6">
       {urgent && answer.urgentRedFlags.length > 0 ? (
@@ -136,12 +142,6 @@ export function AnswerCards({ answer, shop = [] }: { answer: AevumAnswer; shop?:
               </li>
             ))}
           </ul>
-        </Section>
-      ) : null}
-
-      {!urgent && answer.urgentRedFlags.length > 0 ? (
-        <Section title="Seek care if">
-          <Bullets items={answer.urgentRedFlags} />
         </Section>
       ) : null}
 

@@ -119,7 +119,7 @@ export async function POST(request: Request) {
 
   try {
     const client = openaiClient();
-    const answer = await ask(client, input);
+    const answer = calm(await ask(client, input));
     return NextResponse.json({ answer, urgent: false, shop });
   } catch (error) {
     if (error instanceof MissingKeyError) {
@@ -127,6 +127,21 @@ export async function POST(request: Request) {
     }
     return NextResponse.json(describeFailure(error), { status: 502 });
   }
+}
+
+/**
+ * Only the deterministic red-flag check above may call something urgent. The
+ * model sometimes labels an ordinary dosing question "urgent" or lists generic
+ * warning signs; strip those so a normal answer never reads as an emergency.
+ */
+function calm(answer: AevumAnswer): AevumAnswer {
+  return {
+    ...answer,
+    classification:
+      answer.classification.type === "urgent_flag" ? { type: "general_information" } : answer.classification,
+    risk: answer.risk.level === "urgent" ? { ...answer.risk, level: "elevated" } : answer.risk,
+    urgentRedFlags: [],
+  };
 }
 
 /**
