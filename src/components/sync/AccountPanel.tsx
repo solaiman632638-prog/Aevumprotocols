@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { AuthFlow } from "@/components/sync/AuthFlow";
 import { JoinPage } from "@/components/sync/JoinPage";
+import { NovaEvumCode } from "@/components/sync/NovaEvumCode";
 import { syncClient } from "@/lib/sync/client";
 import { friendly, MIN_PASSWORD } from "@/lib/sync/errors";
 import { syncNow } from "@/lib/sync/sync";
@@ -144,6 +145,7 @@ export function AccountPanel({ initialMode = "signup" }: { initialMode?: "signup
             <button type="button" onClick={signOut} className="btn-secondary">Sign out</button>
           </div>
         </section>
+        <NovaEvumCode />
         {statusLine}
       </Frame>
     );
