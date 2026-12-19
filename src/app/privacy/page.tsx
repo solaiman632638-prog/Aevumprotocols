@@ -75,6 +75,12 @@ export default function PrivacyPage() {
           <li>OpenAI, which answers Aevum AI questions and analyses body photos you upload.</li>
         </ul>
         <p>These providers may store data on servers outside Canada.</p>
+        <p>
+          Aevum Performance and the NovaEvum store are run by the same operator. Your account&apos;s
+          name, email, sign-up date and last sign-in appear in the store&apos;s private admin page so
+          the operator can manage accounts from both sites in one place. They are not added to the
+          store&apos;s mailing list, and the store does not email you because of it.
+        </p>
       </section>
 
       <section>
